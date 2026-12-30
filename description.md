@@ -1,0 +1,1 @@
+Introduces Graph Network-based Simulators (GNS), a general framework for learning complex physical simulations (fluids, rigid solids, deformable materials) by representing particles as nodes in a graph and computing dynamics via learned message-passing.

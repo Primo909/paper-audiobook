@@ -15,6 +15,13 @@
     <itunes:author>Paper Audiobook</itunes:author>
     <itunes:explicit>false</itunes:explicit>
 
+    <itunes:image href="https://primo909.github.io/paper-audiobook/cover.jpg"/>
+    <image>
+      <url>https://primo909.github.io/paper-audiobook/cover.jpg</url>
+      <title>Paper Audiobook</title>
+      <link>https://primo909.github.io/paper-audiobook/</link>
+    </image>
+
     <atom:link
       href="https://primo909.github.io/paper-audiobook/feed.xml"
       rel="self"
@@ -32,7 +39,7 @@
         length="12000000"
         type="audio/mpeg"/>
 
-      <!-- Illustrative 20:00 duration for 15% / 75% timestamps -->
+      <!-- Illustrative 20:00 duration -->
       <itunes:duration>00:20:00</itunes:duration>
 
       <!-- Podcasting 2.0 external chapters -->
@@ -52,11 +59,7 @@
         <p><strong>Source:</strong> <a href="https://arxiv.org/html/2002.09405v2">arXiv:2002.09405v2 (HTML)</a> | <a href="https://arxiv.org/abs/2002.09405v2">Abstract</a></p>
 
         <h3>Summary</h3>
-        <p>
-          Introduces Graph Network-based Simulators (GNS), a general framework for learning complex physical simulations
-          (fluids, rigid solids, deformable materials) by representing particles as nodes in a graph and computing
-          dynamics via learned message-passing.
-        </p>
+        <p>Introduces Graph Network-based Simulators (GNS), a general framework for learning complex physical simulations (fluids, rigid solids, deformable materials) by representing particles as nodes in a graph and computing dynamics via learned message-passing.</p>
 
         <h3>Chapters (0% / 15% / 75%)</h3>
         <ul>
@@ -66,10 +69,21 @@
         </ul>
 
         <h3>Figures</h3>
-        <p><img src="https://arxiv.org/html/2002.09405v2/extracted/x1.png" alt="Figure 1: GNS Overview" style="max-width:100%;" /></p>
-        <p><em>Figure 1:</em> Overview of the Graph Network-based Simulator (GNS) framework.</p>
+        <p><img src="https://primo909.github.io/paper-audiobook/figure-1.png" alt="Figure 1: GNS Rollouts" style="max-width:100%;" /></p>
+        <p><em>Figure 1.</em> Rollouts of our GNS model for our Water-3D, Goop-3D and Sand-3D datasets. It learns to simulate rich materials at resolutions sufficient for high-quality rendering.</p>
 
-        <p><a href="https://primo909.github.io/paper-audiobook/">View full figures, tables, and interactive chapter player</a></p>
+        <p><img src="https://primo909.github.io/paper-audiobook/figure-2.png" alt="Figure 2: GNS Architecture" style="max-width:100%;" /></p>
+        <p><em>Figure 2.</em> <strong>(a)</strong> Our GNS predicts future states represented as particles using its learned dynamics model, <em>d<sub>&theta;</sub></em>, and a fixed update procedure. <strong>(b)</strong> The <em>d<sub>&theta;</sub></em> uses an &ldquo;encode-process-decode&rdquo; scheme, which computes dynamics information, <em>Y</em>, from input state, <em>X</em>. <strong>(c)</strong> The Encoder constructs latent graph, <em>G</em><sup>0</sup>, from the input state, <em>X</em>. <strong>(d)</strong> The Processor performs <em>M</em> rounds of learned message-passing over the latent graphs, <em>G</em><sup>0</sup>, &hellip;, <em>G<sup>M</sup></em>. <strong>(e)</strong> The Decoder extracts dynamics information, <em>Y</em>, from the final latent graph, <em>G<sup>M</sup></em>.</p>
+
+        <h3>Table 1 Summary (Selected 3D Domains)</h3>
+        <p>Maximum number of particles (<em>N</em>), sequence length (<em>K</em>), and MSE on the held-out test set:</p>
+        <ul>
+          <li><strong>Water-3D (SPH):</strong> N=13k, K=800, 1-step=8.66&times;10<sup>&minus;9</sup>, Rollout=10.1&times;10<sup>&minus;3</sup></li>
+          <li><strong>Sand-3D:</strong> N=20k, K=350, 1-step=1.42&times;10<sup>&minus;9</sup>, Rollout=0.554&times;10<sup>&minus;3</sup></li>
+          <li><strong>Goop-3D:</strong> N=14k, K=300, 1-step=1.32&times;10<sup>&minus;9</sup>, Rollout=0.618&times;10<sup>&minus;3</sup></li>
+        </ul>
+
+        <p><a href="https://primo909.github.io/paper-audiobook/">View full Table 1, figures, and interactive chapter player</a></p>
       ]]></description>
     </item>
   </channel>

@@ -1,0 +1,173 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   width="1400"
+   height="1400"
+   viewBox="0 0 1400 1400"
+   version="1.1"
+   id="svg14"
+   sodipodi:docname="paper-audiobook-cover-v4.svg"
+   inkscape:version="1.4 (e7c3feb1, 2024-10-09)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview14"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:zoom="0.41576401"
+     inkscape:cx="839.41851"
+     inkscape:cy="760.04656"
+     inkscape:window-width="1512"
+     inkscape:window-height="855"
+     inkscape:window-x="0"
+     inkscape:window-y="33"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg14" />
+  <defs
+     id="defs2">
+    <linearGradient
+       id="bg"
+       x2="1"
+       y2="1">
+      <stop
+         stop-color="#101e32"
+         id="stop1" />
+      <stop
+         offset="1"
+         stop-color="#07101e"
+         id="stop2" />
+    </linearGradient>
+    <pattern
+       id="grid"
+       width="70"
+       height="70"
+       patternUnits="userSpaceOnUse">
+      <path
+         d="M70 0H0V70"
+         fill="none"
+         stroke="#b8d7e9"
+         stroke-opacity=".055"
+         id="path2" />
+    </pattern>
+  </defs>
+  <rect
+     width="1400"
+     height="1400"
+     fill="url(#bg)"
+     id="rect2" />
+  <rect
+     width="1400"
+     height="1400"
+     fill="url(#grid)"
+     id="rect3" />
+  <path
+     d="m 700,818.29711 v -506.25 q -209.25,-148.5 -540,-67.5 v 499.5 q 310.5,-60.75 540,74.25 z"
+     fill="#172e42"
+     stroke="#e7f2ef"
+     stroke-width="12.15"
+     id="path3"
+     style="stroke-linejoin:round" />
+  <path
+     d="m 700,818.29711 v -506.25 q 209.25,-148.5 540,-67.5 v 499.5 q -310.5,-60.75 -540,74.25 z"
+     fill="#142a3d"
+     stroke="#e7f2ef"
+     stroke-width="12.15"
+     id="path4"
+     style="stroke-linejoin:round" />
+  <g
+     fill="none"
+     stroke="#6b9baf"
+     stroke-width="4"
+     id="g5"
+     transform="matrix(1.35,0,0,1.35,-245,-214.45289)"
+     style="stroke-linejoin:round">
+    <path
+       d="M 350,390 485,365 620,420 385,520 545,500 650,620 400,650 545,500 485,365 385,520 400,650 650,620 620,420 545,500"
+       id="path5" />
+  </g>
+  <g
+     fill="#a0f4db"
+     id="g11"
+     transform="matrix(1.35,0,0,1.35,-245,-214.45289)"
+     style="stroke-linejoin:round">
+    <circle
+       cx="350"
+       cy="390"
+       r="10"
+       id="circle5" />
+    <circle
+       cx="485"
+       cy="365"
+       r="10"
+       id="circle6" />
+    <circle
+       cx="620"
+       cy="420"
+       r="10"
+       id="circle7" />
+    <circle
+       cx="385"
+       cy="520"
+       r="10"
+       id="circle8" />
+    <circle
+       cx="545"
+       cy="500"
+       r="12"
+       id="circle9" />
+    <circle
+       cx="650"
+       cy="620"
+       r="10"
+       id="circle10" />
+    <circle
+       cx="400"
+       cy="650"
+       r="10"
+       id="circle11" />
+  </g>
+  <g
+     stroke="#73e1d3"
+     stroke-width="15"
+     stroke-linecap="round"
+     id="g12"
+     transform="matrix(1.35,0,0,1.35,-237.52487,-162.12697)"
+     style="stroke-linejoin:round">
+    <path
+       d="m 765,465 v 32 m 38,-67 v 102 m 38,-157 v 212 m 38,-172 v 132 m 38,-209 v 286 m 38,-219 v 152 m 38,-117 v 82 m 38,-57 v 32"
+       id="path11" />
+  </g>
+  <path
+     d="M 164.64787,780.99471 C 365.06758,753.80314 532.62957,764.68414 700,863.24186 857.69156,768.31371 1042.4207,746.58204 1240.4207,787.08204"
+     fill="none"
+     stroke="#4cbec5"
+     stroke-width="4.05"
+     id="path12"
+     style="stroke-linejoin:round"
+     sodipodi:nodetypes="ccc" />
+  <g
+     font-family="Arial,Helvetica,sans-serif"
+     font-weight="bold"
+     fill="#f1f5f2"
+     text-anchor="middle"
+     id="g14">
+    <text
+       x="700"
+       y="1080"
+       font-size="172"
+       letter-spacing="-7"
+       id="text13">Paper</text>
+    <text
+       x="700"
+       y="1240"
+       font-size="172"
+       letter-spacing="-7"
+       id="text14">Audiobook</text>
+  </g>
+</svg>

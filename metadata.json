@@ -1,0 +1,105 @@
+{
+  "site": {
+    "title": "Paper Audiobook",
+    "base_url": "https://primo909.github.io/paper-audiobook/",
+    "feed_url": "https://primo909.github.io/paper-audiobook/feed.xml",
+    "description": "Scientific paper audiobooks on machine learning, physics simulation, and graph networks.",
+    "language": "en",
+    "author": "Paper Audiobook",
+    "explicit": false,
+    "cover_image": "cover.jpg"
+  },
+  "episode": {
+    "title": "Learning to Simulate Complex Physics with Graph Networks",
+    "arxiv_id": "2002.09405v2",
+    "guid": "arxiv-2002.09405v2",
+    "pub_date": "Wed, 30 Dec 2026 12:00:00 GMT",
+    "authors": [
+      "Alvaro Sanchez-Gonzalez",
+      "Jonathan Godwin",
+      "Tobias Pfaff",
+      "Rex Ying",
+      "Jure Leskovec",
+      "Peter W. Battaglia"
+    ],
+    "arxiv_html_url": "https://arxiv.org/html/2002.09405v2",
+    "arxiv_abs_url": "https://arxiv.org/abs/2002.09405v2",
+    "abstract_html": "This paper introduces <strong>Graph Network-based Simulators (GNS)</strong>, a general framework for learning to simulate complex physical systems using particle-based representations and graph networks. The model uses an Encoder-Processor-Decoder architecture that computes particle interactions via learned message-passing steps and generalizes across materials, resolutions, and longer rollouts.",
+    "audio": {
+      "local_path": null,
+      "url": "https://dn710802.ca.archive.org/0/items/memory_rm_librivox/memoryhowtouseit_01_atkinson.mp3",
+      "mime_type": "audio/mpeg",
+      "length_bytes": 12000000,
+      "duration_seconds": 1200,
+      "chapters_source": "auto",
+      "note": "Placeholder MP3 served from Archive.org. Chapter buttons jump dynamically by percentage of the track.",
+      "placeholder": true
+    },
+    "chapters_file": "chapters.json",
+    "chapters": [
+      {
+        "title": "Intro",
+        "start_pct": 0.0,
+        "description": "motivation, particle-based simulation, and GNS overview"
+      },
+      {
+        "title": "Body",
+        "start_pct": 0.15,
+        "description": "Encoder-Processor-Decoder architecture, experiments, and ablations"
+      },
+      {
+        "title": "End",
+        "start_pct": 0.75,
+        "description": "generalization, limitations, and conclusions"
+      }
+    ],
+    "figures": [
+      {
+        "src": "figure-1.png",
+        "alt": "Figure 1: Rollouts of our GNS model for Water-3D, Goop-3D and Sand-3D",
+        "rss_alt": "Figure 1: GNS Rollouts",
+        "caption_html": "<strong><em>Figure 1.</em></strong> Rollouts of our GNS model for our <span style=\"font-variant: small-caps;\">Water-3D</span>, <span style=\"font-variant: small-caps;\">Goop-3D</span> and <span style=\"font-variant: small-caps;\">Sand-3D</span> datasets. It learns to simulate rich materials at resolutions sufficient for high-quality rendering.",
+        "rss_caption_html": "<em>Figure 1.</em> Rollouts of our GNS model for our Water-3D, Goop-3D and Sand-3D datasets. It learns to simulate rich materials at resolutions sufficient for high-quality rendering."
+      },
+      {
+        "src": "figure-2.png",
+        "alt": "Figure 2: GNS Encoder-Processor-Decoder Architecture",
+        "rss_alt": "Figure 2: GNS Architecture",
+        "caption_html": "<strong><em>Figure 2.</em></strong> <strong>(a)</strong> Our GNS predicts future states represented as particles using its learned dynamics model, <em>d<sub>&theta;</sub></em>, and a fixed update procedure. <strong>(b)</strong> The <em>d<sub>&theta;</sub></em> uses an &ldquo;encode-process-decode&rdquo; scheme, which computes dynamics information, <em>Y</em>, from input state, <em>X</em>. <strong>(c)</strong> The <span style=\"font-variant: small-caps;\">Encoder</span> constructs latent graph, <em>G</em><sup>0</sup>, from the input state, <em>X</em>. <strong>(d)</strong> The <span style=\"font-variant: small-caps;\">Processor</span> performs <em>M</em> rounds of learned message-passing over the latent graphs, <em>G</em><sup>0</sup>, &hellip;, <em>G<sup>M</sup></em>. <strong>(e)</strong> The <span style=\"font-variant: small-caps;\">Decoder</span> extracts dynamics information, <em>Y</em>, from the final latent graph, <em>G<sup>M</sup></em>.",
+        "rss_caption_html": "<em>Figure 2.</em> <strong>(a)</strong> Our GNS predicts future states represented as particles using its learned dynamics model, <em>d<sub>&theta;</sub></em>, and a fixed update procedure. <strong>(b)</strong> The <em>d<sub>&theta;</sub></em> uses an &ldquo;encode-process-decode&rdquo; scheme, which computes dynamics information, <em>Y</em>, from input state, <em>X</em>. <strong>(c)</strong> The Encoder constructs latent graph, <em>G</em><sup>0</sup>, from the input state, <em>X</em>. <strong>(d)</strong> The Processor performs <em>M</em> rounds of learned message-passing over the latent graphs, <em>G</em><sup>0</sup>, &hellip;, <em>G<sup>M</sup></em>. <strong>(e)</strong> The Decoder extracts dynamics information, <em>Y</em>, from the final latent graph, <em>G<sup>M</sup></em>."
+      }
+    ],
+    "table1": {
+      "title": "Table 1. Experimental Domains & Quantitative Model Accuracy (MSE)",
+      "caption_html": "List of maximum number of particles <em>N</em>, sequence length <em>K</em>, and quantitative model accuracy (MSE) on the held-out test set.",
+      "rss_title": "Table 1 Summary (Selected 3D Domains)",
+      "rss_caption_html": "Maximum number of particles (<em>N</em>), sequence length (<em>K</em>), and MSE on the held-out test set:",
+      "rss_highlight_rows": [0, 1, 2],
+      "headers": [
+        { "label_html": "Experimental domain", "numeric": false },
+        { "label_html": "<em>N</em>", "numeric": true },
+        { "label_html": "<em>K</em>", "numeric": true },
+        { "label_html": "1-step (&times;10<sup>&minus;9</sup>)", "numeric": true },
+        { "label_html": "Rollout (&times;10<sup>&minus;3</sup>)", "numeric": true }
+      ],
+      "rows": [
+        { "domain": "Water-3D (SPH)", "N": "13k", "K": "800", "one_step": "8.66", "rollout": "10.1" },
+        { "domain": "Sand-3D", "N": "20k", "K": "350", "one_step": "1.42", "rollout": "0.554" },
+        { "domain": "Goop-3D", "N": "14k", "K": "300", "one_step": "1.32", "rollout": "0.618" },
+        { "domain": "Water-3D-S (SPH)", "N": "5.8k", "K": "800", "one_step": "9.66", "rollout": "9.52" },
+        { "domain": "BoxBath (PBD)", "N": "1k", "K": "150", "one_step": "54.5", "rollout": "4.2" },
+        { "domain": "Water", "N": "1.9k", "K": "1000", "one_step": "2.82", "rollout": "17.4", "divider": true },
+        { "domain": "Sand", "N": "2k", "K": "320", "one_step": "6.23", "rollout": "2.37" },
+        { "domain": "Goop", "N": "1.9k", "K": "400", "one_step": "2.91", "rollout": "1.89" },
+        { "domain": "MultiMaterial", "N": "2k", "K": "1000", "one_step": "1.81", "rollout": "16.9" },
+        { "domain": "FluidShake", "N": "1.3k", "K": "2000", "one_step": "2.1", "rollout": "20.1" },
+        { "domain": "WaterDrop", "N": "1k", "K": "1000", "one_step": "1.52", "rollout": "7.01" },
+        { "domain": "WaterDrop-XL", "N": "7.1k", "K": "1000", "one_step": "1.23", "rollout": "14.9" },
+        { "domain": "WaterRamps", "N": "2.3k", "K": "600", "one_step": "4.91", "rollout": "11.6" },
+        { "domain": "SandRamps", "N": "3.3k", "K": "400", "one_step": "2.77", "rollout": "2.07" },
+        { "domain": "RandomFloor", "N": "3.4k", "K": "600", "one_step": "2.77", "rollout": "6.72" },
+        { "domain": "Continuous", "N": "4.3k", "K": "400", "one_step": "2.06", "rollout": "1.06" }
+      ]
+    }
+  }
+}
