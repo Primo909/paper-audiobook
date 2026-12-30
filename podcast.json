@@ -1,0 +1,12 @@
+{
+  "title": "Paper Audiobook",
+  "base_url": "https://primo909.github.io/paper-audiobook/",
+  "feed_url": "https://primo909.github.io/paper-audiobook/feed.xml",
+  "description": "Scientific paper audiobooks on machine learning, physics simulation, and graph networks. Audio narration and show notes are adapted from open-access scientific papers with full attribution to the original authors. Unless otherwise noted, original papers remain under their respective licenses, and podcast audio, packaging, and show notes by Paper Audiobook are licensed under Creative Commons Attribution 4.0 International (CC BY 4.0) — https://creativecommons.org/licenses/by/4.0/. You are free to share and adapt this material for any purpose, provided you give appropriate credit, link to the license, and indicate if changes were made.",
+  "copyright": "CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/",
+  "language": "en",
+  "author": "Paper Audiobook",
+  "explicit": false,
+  "cover_image": "paper-audiobook-cover.png",
+  "episodes_dir": "episodes"
+}

@@ -9,8 +9,9 @@
     <title>Paper Audiobook</title>
     <link>https://primo909.github.io/paper-audiobook/</link>
     <description>
-      Scientific paper audiobooks on machine learning, physics simulation, and graph networks.
+      Scientific paper audiobooks on machine learning, physics simulation, and graph networks. Audio narration and show notes are adapted from open-access scientific papers with full attribution to the original authors. Unless otherwise noted, original papers remain under their respective licenses, and podcast audio, packaging, and show notes by Paper Audiobook are licensed under Creative Commons Attribution 4.0 International (CC BY 4.0) — https://creativecommons.org/licenses/by/4.0/. You are free to share and adapt this material for any purpose, provided you give appropriate credit, link to the license, and indicate if changes were made.
     </description>
+    <copyright>CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/</copyright>
     <language>en</language>
     <itunes:author>Paper Audiobook</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -44,7 +45,7 @@
 
       <!-- Podcasting 2.0 external chapters -->
       <podcast:chapters
-        url="https://primo909.github.io/paper-audiobook/chapters.json"
+        url="https://primo909.github.io/paper-audiobook/episodes/2020_09_14_learning_to_simulate_complex_physics/chapters.json"
         type="application/json+chapters"/>
 
       <!-- Podlove Simple Chapters (supported natively by AntennaPod) -->
@@ -69,10 +70,10 @@
         </ul>
 
         <h3>Figures</h3>
-        <p><img src="https://primo909.github.io/paper-audiobook/figure-1.png" alt="Figure 1: GNS Rollouts" style="max-width:100%;" /></p>
+        <p><img src="https://primo909.github.io/paper-audiobook/episodes/2020_09_14_learning_to_simulate_complex_physics/figure-1.png" alt="Figure 1: GNS Rollouts" style="max-width:100%;" /></p>
         <p><em>Figure 1.</em> Rollouts of our GNS model for our Water-3D, Goop-3D and Sand-3D datasets. It learns to simulate rich materials at resolutions sufficient for high-quality rendering.</p>
 
-        <p><img src="https://primo909.github.io/paper-audiobook/figure-2.png" alt="Figure 2: GNS Architecture" style="max-width:100%;" /></p>
+        <p><img src="https://primo909.github.io/paper-audiobook/episodes/2020_09_14_learning_to_simulate_complex_physics/figure-2.png" alt="Figure 2: GNS Architecture" style="max-width:100%;" /></p>
         <p><em>Figure 2.</em> <strong>(a)</strong> Our GNS predicts future states represented as particles using its learned dynamics model, <em>d<sub>&theta;</sub></em>, and a fixed update procedure. <strong>(b)</strong> The <em>d<sub>&theta;</sub></em> uses an &ldquo;encode-process-decode&rdquo; scheme, which computes dynamics information, <em>Y</em>, from input state, <em>X</em>. <strong>(c)</strong> The Encoder constructs latent graph, <em>G</em><sup>0</sup>, from the input state, <em>X</em>. <strong>(d)</strong> The Processor performs <em>M</em> rounds of learned message-passing over the latent graphs, <em>G</em><sup>0</sup>, &hellip;, <em>G<sup>M</sup></em>. <strong>(e)</strong> The Decoder extracts dynamics information, <em>Y</em>, from the final latent graph, <em>G<sup>M</sup></em>.</p>
 
         <h3>Table 1 Summary (Selected 3D Domains)</h3>
@@ -83,7 +84,7 @@
           <li><strong>Goop-3D:</strong> N=14k, K=300, 1-step=1.32&times;10<sup>&minus;9</sup>, Rollout=0.618&times;10<sup>&minus;3</sup></li>
         </ul>
 
-        <p><a href="https://primo909.github.io/paper-audiobook/">View full Table 1, figures, and interactive chapter player</a></p>
+        <p><a href="https://primo909.github.io/paper-audiobook/">Paper Audiobook feed &amp; subscription page</a></p>
       ]]></description>
     </item>
   </channel>
