@@ -15,9 +15,9 @@
     <itunes:author>Paper Audiobook</itunes:author>
     <itunes:explicit>false</itunes:explicit>
 
-    <itunes:image href="https://primo909.github.io/paper-audiobook/cover.jpg"/>
+    <itunes:image href="https://primo909.github.io/paper-audiobook/paper-audiobook-cover.png"/>
     <image>
-      <url>https://primo909.github.io/paper-audiobook/cover.jpg</url>
+      <url>https://primo909.github.io/paper-audiobook/paper-audiobook-cover.png</url>
       <title>Paper Audiobook</title>
       <link>https://primo909.github.io/paper-audiobook/</link>
     </image>

@@ -7,7 +7,7 @@
     "language": "en",
     "author": "Paper Audiobook",
     "explicit": false,
-    "cover_image": "cover.jpg"
+    "cover_image": "paper-audiobook-cover.png"
   },
   "episode": {
     "title": "Learning to Simulate Complex Physics with Graph Networks",
