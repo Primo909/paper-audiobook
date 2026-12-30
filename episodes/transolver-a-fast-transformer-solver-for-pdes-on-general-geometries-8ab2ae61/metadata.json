@@ -1,0 +1,336 @@
+{
+  "arxiv_abs_url": "https://arxiv.org/abs/2402.02366v1",
+  "arxiv_html_url": "https://arxiv.org/html/2402.02366v1",
+  "arxiv_id": "2402.02366v1",
+  "audio": {
+    "chapters_source": "metadata",
+    "duration_seconds": 6992.05,
+    "length_bytes": 83907451,
+    "local_path": "audio.mp3",
+    "mime_type": "audio/mpeg",
+    "placeholder": false,
+    "url": null
+  },
+  "authors": [
+    "Haixu Wu",
+    "Huakun Luo",
+    "Haowen Wang",
+    "Jianmin Wang",
+    "Mingsheng Long"
+  ],
+  "chapters": [
+    {
+      "start_time": 0.0,
+      "title": "Paper information"
+    },
+    {
+      "start_time": 11.15,
+      "title": "Opening"
+    },
+    {
+      "start_time": 31.0,
+      "title": "Abstract"
+    },
+    {
+      "start_time": 113.62499999999999,
+      "title": "Introduction"
+    },
+    {
+      "start_time": 489.92500000000007,
+      "title": "Neural PDE Solvers"
+    },
+    {
+      "start_time": 816.1249999999999,
+      "title": "Geometric Deep Learning"
+    },
+    {
+      "start_time": 875.2999999999998,
+      "title": "Method"
+    },
+    {
+      "start_time": 969.5249999999999,
+      "title": "Learning Physics-Aware Tokens"
+    },
+    {
+      "start_time": 1344.8249999999998,
+      "title": "Transolver"
+    },
+    {
+      "start_time": 1777.25,
+      "title": "Experiments"
+    },
+    {
+      "start_time": 2307.7000000000003,
+      "title": "Main Results"
+    },
+    {
+      "start_time": 3112.000000000002,
+      "title": "Model Analysis"
+    },
+    {
+      "start_time": 3328.425000000002,
+      "title": "Conclusions"
+    },
+    {
+      "start_time": 4375.100000000003,
+      "title": "Appendix: Implementation Details"
+    },
+    {
+      "start_time": 4499.150000000003,
+      "title": "Appendix: Benchmarks"
+    },
+    {
+      "start_time": 4925.150000000002,
+      "title": "Appendix: Metrics"
+    },
+    {
+      "start_time": 5132.650000000003,
+      "title": "Appendix: Implementations"
+    },
+    {
+      "start_time": 5591.000000000004,
+      "title": "Appendix: Full Ablations"
+    },
+    {
+      "start_time": 5795.7000000000035,
+      "title": "Appendix: Addition Visualizations"
+    },
+    {
+      "start_time": 5808.625000000004,
+      "title": "Appendix: Learned Slices"
+    },
+    {
+      "start_time": 5998.950000000004,
+      "title": "Appendix: Showcases"
+    },
+    {
+      "start_time": 6036.075000000004,
+      "title": "Appendix: Addition Experiments"
+    },
+    {
+      "start_time": 6045.025000000004,
+      "title": "Appendix: Model Scalability"
+    },
+    {
+      "start_time": 6140.650000000004,
+      "title": "Appendix: Adaptive Multiscale Modeling"
+    },
+    {
+      "start_time": 6365.350000000004,
+      "title": "Appendix: Standard Deviations"
+    },
+    {
+      "start_time": 6600.9500000000035,
+      "title": "Appendix: Full Efficiency Analysis"
+    }
+  ],
+  "chapters_file": "chapters.json",
+  "figures": [
+    {
+      "alt": "Figure 1: Visualization of learned slices in Transolver. For each case, the leftmost subfigure is model input and the right shows learned slices. A brighter color indicates the mesh point is more ascribed to the corresponding slice. See Appendix <ref> for more visualizations.",
+      "caption_html": "Figure 1: Visualization of learned slices in Transolver. For each case, the leftmost subfigure is model input and the right shows learned slices. A brighter color indicates the mesh point is more ascribed to the corresponding slice. See Appendix &lt;ref&gt; for more visualizations.",
+      "src": "figure-001-d611402128dc.png"
+    },
+    {
+      "alt": "Figure 2: Learning physics-aware tokens from Transolver slices.",
+      "caption_html": "Figure 2: Learning physics-aware tokens from Transolver slices.",
+      "src": "figure-002-afc0ac898b1c.png"
+    },
+    {
+      "alt": "Figure 3: Overall design of Transolver layer, which replaces the standard attention with Physics-Attention. Each head encodes the input domain into a series of physics-aware tokens and then captures physical correlations under intricate geometrics by attention among tokens.",
+      "caption_html": "Figure 3: Overall design of Transolver layer, which replaces the standard attention with Physics-Attention. Each head encodes the input domain into a series of physics-aware tokens and then captures physical correlations under intricate geometrics by attention among tokens.",
+      "src": "figure-003-b02663674da5.png"
+    },
+    {
+      "alt": "Table 1: Summary of experiment benchmarks, which includes various geometrics. #Mesh records the size of discretized meshes.",
+      "caption_html": "Table 1: Summary of experiment benchmarks, which includes various geometrics. #Mesh records the size of discretized meshes.",
+      "src": "table-001-6ff9d30641f4.png"
+    },
+    {
+      "alt": "Table 2: Performance comparison on standard benchmarks. Relative L2 is recorded. A smaller value indicates better performance. For clarity, the best result is in bold and the second best is underlined. Promotion refers to the relative error reduction w.r.t. the second best model (1-Our error/The second best error) on each benchmark. “/” means that the baseline cannot apply to this benchmark.",
+      "caption_html": "Table 2: Performance comparison on standard benchmarks. Relative L2 is recorded. A smaller value indicates better performance. For clarity, the best result is in bold and the second best is underlined. Promotion refers to the relative error reduction w.r.t. the second best model (1-Our error/The second best error) on each benchmark. “/” means that the baseline cannot apply to this benchmark.",
+      "src": "table-002-1e91d68bae23.png"
+    },
+    {
+      "alt": "Figure 4: Car and airfoil design tasks. The key problem is to estimate the drag and lift force of a driving car or a flying airplane.",
+      "caption_html": "Figure 4: Car and airfoil design tasks. The key problem is to estimate the drag and lift force of a driving car or a flying airplane.",
+      "src": "figure-004-6e4f2c6024fb.png"
+    },
+    {
+      "alt": "Table 3: Performance comparison on practical design tasks. Both benchmarks are with unstructured mesh. In addition to the relative L2 of the surrounding (Volume) and surface (Surf) physics fields, the relative L2 of drag coefficient (C_D) and lift coefficient (C_L) is also recorded, along with their Spearman’s rank correlations ρ_D and ρ_L. A Spearman's correlation close to 1 indicates better performance.",
+      "caption_html": "Table 3: Performance comparison on practical design tasks. Both benchmarks are with unstructured mesh. In addition to the relative L2 of the surrounding (Volume) and surface (Surf) physics fields, the relative L2 of drag coefficient (C_D) and lift coefficient (C_L) is also recorded, along with their Spearman’s rank correlations ρ_D and ρ_L. A Spearman&#x27;s correlation close to 1 indicates better performance.",
+      "src": "table-003-b10799b570c9.png"
+    },
+    {
+      "alt": "Table 4: Ablations on Physics-Attention. We experiment on two variants: changing the number of slices M and replacing the learnable slices with fixed regular squares in 4× 4 size (#Regular Squares). Efficiency is calculated on inputs with 1024 unstructured mesh points and batch size as 1. See Appendix <ref> for full ablations.",
+      "caption_html": "Table 4: Ablations on Physics-Attention. We experiment on two variants: changing the number of slices M and replacing the learnable slices with fixed regular squares in 4× 4 size (#Regular Squares). Efficiency is calculated on inputs with 1024 unstructured mesh points and batch size as 1. See Appendix &lt;ref&gt; for full ablations.",
+      "src": "table-004-e7acf4443118.png"
+    },
+    {
+      "alt": "Figure 5: Efficiency comparison on Elasticity (972 mesh points) and Shape-Net Car (32,186 mesh points). Metrics are measured on the batch size as 1 and one epoch contains 1000 iterations. The growth curves w.r.t. input mesh size are provided in Appendix <ref>.",
+      "caption_html": "Figure 5: Efficiency comparison on Elasticity (972 mesh points) and Shape-Net Car (32,186 mesh points). Metrics are measured on the batch size as 1 and one epoch contains 1000 iterations. The growth curves w.r.t. input mesh size are provided in Appendix &lt;ref&gt;.",
+      "src": "figure-005-519a771ebcc7.png"
+    },
+    {
+      "alt": "Figure 6: Physics-Attention visualization on Elasticity: (a) slice weights in the last layer of Transolver for both original and resampled meshes, (b) attention maps of the last layer in Transolver and Galerkin Transformer <cit.>. See Appendix <ref> for more visualizations.",
+      "caption_html": "Figure 6: Physics-Attention visualization on Elasticity: (a) slice weights in the last layer of Transolver for both original and resampled meshes, (b) attention maps of the last layer in Transolver and Galerkin Transformer &lt;cit.&gt;. See Appendix &lt;ref&gt; for more visualizations.",
+      "src": "figure-006-d7cece87f48e.png"
+    },
+    {
+      "alt": "Figure 7: Case study on error maps of different models. Notably, Shape-Net Car requires to predict the surrounding velocity and surface pressure simultaneously. For clearness, we plot the error on volume and surface separately. See Appendix <ref> for more showcases.",
+      "caption_html": "Figure 7: Case study on error maps of different models. Notably, Shape-Net Car requires to predict the surrounding velocity and surface pressure simultaneously. For clearness, we plot the error on volume and surface separately. See Appendix &lt;ref&gt; for more showcases.",
+      "src": "figure-007-c46c2fe1d301.png"
+    },
+    {
+      "alt": "Figure 8: Model scalability on Darcy. We re-train the Transolver for PDEs on different (a) resolutions, (b) training samples and (c) model layers. See Appendix <ref> for full results on all benchmarks.",
+      "caption_html": "Figure 8: Model scalability on Darcy. We re-train the Transolver for PDEs on different (a) resolutions, (b) training samples and (c) model layers. See Appendix &lt;ref&gt; for full results on all benchmarks.",
+      "src": "figure-008-4c740a49b841.png"
+    },
+    {
+      "alt": "Table 5: Summary of experiment benchmarks, where the first six datasets are from FNO <cit.> and geo-FNO <cit.>, Shape-Net Car is from <cit.> and preprocessed by <cit.>, and AirfRANS is from <cit.>. #Mesh records the size of discretized meshes. #Dataset is organized as the number of samples in training and test sets.",
+      "caption_html": "Table 5: Summary of experiment benchmarks, where the first six datasets are from FNO &lt;cit.&gt; and geo-FNO &lt;cit.&gt;, Shape-Net Car is from &lt;cit.&gt; and preprocessed by &lt;cit.&gt;, and AirfRANS is from &lt;cit.&gt;. #Mesh records the size of discretized meshes. #Dataset is organized as the number of samples in training and test sets.",
+      "src": "table-005-a3effa3c54c0.png"
+    },
+    {
+      "alt": "Table 6: Training and model configurations of Transolver. Training configurations are directly from previous works without extra tuning <cit.>. Here ℒ_v and ℒ_s represent the loss on volume and surface fields respectively.",
+      "caption_html": "Table 6: Training and model configurations of Transolver. Training configurations are directly from previous works without extra tuning &lt;cit.&gt;. Here ℒ_v and ℒ_s represent the loss on volume and surface fields respectively.",
+      "src": "table-006-8d8307f7884d.png"
+    },
+    {
+      "alt": "Table 7: Full ablations on Physics-Attention. We experiment on three variants: changing the number of slices M and replacing the learnable slices with fixed regular squares in the shape of 4× 4 (#Regular Squares). Efficiency is calculated on 1024 mesh points and batch size as 1. Since #Regular Squares cannot handle unstructured inputs, we omit its efficiency and performance on Elasticity.",
+      "caption_html": "Table 7: Full ablations on Physics-Attention. We experiment on three variants: changing the number of slices M and replacing the learnable slices with fixed regular squares in the shape of 4× 4 (#Regular Squares). Efficiency is calculated on 1024 mesh points and batch size as 1. Since #Regular Squares cannot handle unstructured inputs, we omit its efficiency and performance on Elasticity.",
+      "src": "table-007-c2cb82081904.png"
+    },
+    {
+      "alt": "Figure 9: Visualization of learned slices on the Shape-Net Car benchmark (number of slices M=32). Note that this benchmark involves both volume and mesh geometrics and velocity-pressure joint modeling. For clarity, we only present the slice weights on the surface here. Thus, the sum of visualized weights could be smaller than 1.",
+      "caption_html": "Figure 9: Visualization of learned slices on the Shape-Net Car benchmark (number of slices M=32). Note that this benchmark involves both volume and mesh geometrics and velocity-pressure joint modeling. For clarity, we only present the slice weights on the surface here. Thus, the sum of visualized weights could be smaller than 1.",
+      "src": "figure-009-1f0d28b346f3.png"
+    },
+    {
+      "alt": "Figure 10: Visualization of learned slices on the original Airfoil benchmark (number of slices M=64).",
+      "caption_html": "Figure 10: Visualization of learned slices on the original Airfoil benchmark (number of slices M=64).",
+      "src": "figure-010-81b491b752ab.png"
+    },
+    {
+      "alt": "Figure 11: Visualization of learned slices on the randomly resampled Airfoil benchmark (number of slices M=64).",
+      "caption_html": "Figure 11: Visualization of learned slices on the randomly resampled Airfoil benchmark (number of slices M=64).",
+      "src": "figure-011-6629e809fb8d.png"
+    },
+    {
+      "alt": "Figure 12: Visualization of learned slices on the original Pipe benchmark (number of slices M=64).",
+      "caption_html": "Figure 12: Visualization of learned slices on the original Pipe benchmark (number of slices M=64).",
+      "src": "figure-012-af0f1af75ce3.png"
+    },
+    {
+      "alt": "Figure 13: Visualization of learned slices on the randomly resampled Pipe benchmark (number of slices M=64).",
+      "caption_html": "Figure 13: Visualization of learned slices on the randomly resampled Pipe benchmark (number of slices M=64).",
+      "src": "figure-013-b8a464ea8804.png"
+    },
+    {
+      "alt": "Figure 14: Visualization of learned slices on the original Navier-Stokes benchmark (number of slices M=32).",
+      "caption_html": "Figure 14: Visualization of learned slices on the original Navier-Stokes benchmark (number of slices M=32).",
+      "src": "figure-014-7faad68cb302.png"
+    },
+    {
+      "alt": "Figure 15: Visualization of learned slices on the randomly resampled Navier-Stokes benchmark (number of slices M=32).",
+      "caption_html": "Figure 15: Visualization of learned slices on the randomly resampled Navier-Stokes benchmark (number of slices M=32).",
+      "src": "figure-015-85cddc63ff34.png"
+    },
+    {
+      "alt": "Figure 16: Visualization of learned slices on the original Darcy benchmark (number of slices M=64).",
+      "caption_html": "Figure 16: Visualization of learned slices on the original Darcy benchmark (number of slices M=64).",
+      "src": "figure-016-6300d9c191e4.png"
+    },
+    {
+      "alt": "Figure 17: Visualization of learned slices on the randomly resampled Darcy benchmark (number of slices M=64).",
+      "caption_html": "Figure 17: Visualization of learned slices on the randomly resampled Darcy benchmark (number of slices M=64).",
+      "src": "figure-017-d4faedc10cfe.png"
+    },
+    {
+      "alt": "Figure 18: Showcase comparison with the previous best models: LSM and GNOT. Both prediction results and error maps are provided.",
+      "caption_html": "Figure 18: Showcase comparison with the previous best models: LSM and GNOT. Both prediction results and error maps are provided.",
+      "src": "figure-018-8068323ad7fd.png"
+    },
+    {
+      "alt": "Figure 19: Parameter scalability on six standard benchmarks, where we gradually increase the number of model layers from 8 to 40.",
+      "caption_html": "Figure 19: Parameter scalability on six standard benchmarks, where we gradually increase the number of model layers from 8 to 40.",
+      "src": "figure-019-a567e95ef042.png"
+    },
+    {
+      "alt": "Figure 20: Illustration of adaptive multiscale modeling in Transolver. In addition to the official configuration that all Transolver layers share the same number of slices, we also provide the multiscale configuration where the last 4 layers only use half slices w.r.t first 4 layers.",
+      "caption_html": "Figure 20: Illustration of adaptive multiscale modeling in Transolver. In addition to the official configuration that all Transolver layers share the same number of slices, we also provide the multiscale configuration where the last 4 layers only use half slices w.r.t first 4 layers.",
+      "src": "figure-020-2206e0c9fc72.png"
+    },
+    {
+      "alt": "Table 8: Comparison between official and multiscale configuration. Efficiency is\ncalculated on 1024 mesh points and batch size as 1.",
+      "caption_html": "Table 8: Comparison between official and multiscale configuration. Efficiency is\ncalculated on 1024 mesh points and batch size as 1.",
+      "src": "table-008-20e65c4fcb74.png"
+    },
+    {
+      "alt": "Table 9: Standard deviations of Transolver on all experiments. For clarity, we also list the performance of the second-best model. Especially, for Shape-Net Car and AirfRANS, standard deviations on Spearman's rank correlations of drag or lift coefficients are provided.",
+      "caption_html": "Table 9: Standard deviations of Transolver on all experiments. For clarity, we also list the performance of the second-best model. Especially, for Shape-Net Car and AirfRANS, standard deviations on Spearman&#x27;s rank correlations of drag or lift coefficients are provided.",
+      "src": "table-009-2cd03429f34e.png"
+    },
+    {
+      "alt": "Table 10: Model efficiency comparison in Elasticity (Relative L2) and Shape-Net Car (ρ_D), where we select five Transformer-based methods that can be applied to unstructured meshes. Efficiency is evaluated on inputs of different meshes during training. Running time is measured by the time to complete one epoch, which contains 10^3 iterations. “/” indicates the baseline will fail in this benchmark.",
+      "caption_html": "Table 10: Model efficiency comparison in Elasticity (Relative L2) and Shape-Net Car (ρ_D), where we select five Transformer-based methods that can be applied to unstructured meshes. Efficiency is evaluated on inputs of different meshes during training. Running time is measured by the time to complete one epoch, which contains 10^3 iterations. “/” indicates the baseline will fail in this benchmark.",
+      "src": "table-010-62c9cdd674a7.png"
+    },
+    {
+      "alt": "Figure 21: The growth curves of Transformer-based models w.r.t. the size of input mesh, where the batch size is set as 1. We record the running time and the GPU memory under different mesh points N, which range from 2^10 to 2^15.",
+      "caption_html": "Figure 21: The growth curves of Transformer-based models w.r.t. the size of input mesh, where the batch size is set as 1. We record the running time and the GPU memory under different mesh points N, which range from 2^10 to 2^15.",
+      "src": "figure-021-4cdeea1fdd4b.png"
+    }
+  ],
+  "guid": "arxiv-2402.02366v1",
+  "paper_date": "2024-02-04",
+  "paperreader_files": [
+    "audio.mp3",
+    "chapters.json",
+    "description.md",
+    "description.txt",
+    "figure-001-d611402128dc.png",
+    "figure-002-afc0ac898b1c.png",
+    "figure-003-b02663674da5.png",
+    "figure-004-6e4f2c6024fb.png",
+    "figure-005-519a771ebcc7.png",
+    "figure-006-d7cece87f48e.png",
+    "figure-007-c46c2fe1d301.png",
+    "figure-008-4c740a49b841.png",
+    "figure-009-1f0d28b346f3.png",
+    "figure-010-81b491b752ab.png",
+    "figure-011-6629e809fb8d.png",
+    "figure-012-af0f1af75ce3.png",
+    "figure-013-b8a464ea8804.png",
+    "figure-014-7faad68cb302.png",
+    "figure-015-85cddc63ff34.png",
+    "figure-016-6300d9c191e4.png",
+    "figure-017-d4faedc10cfe.png",
+    "figure-018-8068323ad7fd.png",
+    "figure-019-a567e95ef042.png",
+    "figure-020-2206e0c9fc72.png",
+    "figure-021-4cdeea1fdd4b.png",
+    "index.html",
+    "metadata.json",
+    "podcast-description.md",
+    "preview.html",
+    "table-001-6ff9d30641f4.png",
+    "table-002-1e91d68bae23.png",
+    "table-003-b10799b570c9.png",
+    "table-004-e7acf4443118.png",
+    "table-005-a3effa3c54c0.png",
+    "table-006-8d8307f7884d.png",
+    "table-007-c2cb82081904.png",
+    "table-008-20e65c4fcb74.png",
+    "table-009-2cd03429f34e.png",
+    "table-010-62c9cdd674a7.png",
+    "visuals.json"
+  ],
+  "paperreader_identity": [
+    "2402.02366v1",
+    "2402.02366v1"
+  ],
+  "paperreader_source_hash": "f14e6e06feb0dbb58e3d",
+  "pub_date": "Wed, 30 Dec 2026 19:53:14 GMT",
+  "title": "Transolver: A Fast Transformer Solver for PDEs on General Geometries"
+}

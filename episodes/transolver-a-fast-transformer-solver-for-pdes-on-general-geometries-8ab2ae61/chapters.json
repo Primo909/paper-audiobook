@@ -1,0 +1,109 @@
+{
+  "version": "1.2.0",
+  "chapters": [
+    {
+      "startTime": 0,
+      "title": "Paper information"
+    },
+    {
+      "startTime": 11.15,
+      "title": "Opening"
+    },
+    {
+      "startTime": 31,
+      "title": "Abstract"
+    },
+    {
+      "startTime": 113.625,
+      "title": "Introduction"
+    },
+    {
+      "startTime": 489.925,
+      "title": "Neural PDE Solvers"
+    },
+    {
+      "startTime": 816.125,
+      "title": "Geometric Deep Learning"
+    },
+    {
+      "startTime": 875.3,
+      "title": "Method"
+    },
+    {
+      "startTime": 969.525,
+      "title": "Learning Physics-Aware Tokens"
+    },
+    {
+      "startTime": 1344.825,
+      "title": "Transolver"
+    },
+    {
+      "startTime": 1777.25,
+      "title": "Experiments"
+    },
+    {
+      "startTime": 2307.7,
+      "title": "Main Results"
+    },
+    {
+      "startTime": 3112,
+      "title": "Model Analysis"
+    },
+    {
+      "startTime": 3328.425,
+      "title": "Conclusions"
+    },
+    {
+      "startTime": 4375.1,
+      "title": "Appendix: Implementation Details"
+    },
+    {
+      "startTime": 4499.15,
+      "title": "Appendix: Benchmarks"
+    },
+    {
+      "startTime": 4925.15,
+      "title": "Appendix: Metrics"
+    },
+    {
+      "startTime": 5132.65,
+      "title": "Appendix: Implementations"
+    },
+    {
+      "startTime": 5591,
+      "title": "Appendix: Full Ablations"
+    },
+    {
+      "startTime": 5795.7,
+      "title": "Appendix: Addition Visualizations"
+    },
+    {
+      "startTime": 5808.625,
+      "title": "Appendix: Learned Slices"
+    },
+    {
+      "startTime": 5998.95,
+      "title": "Appendix: Showcases"
+    },
+    {
+      "startTime": 6036.075,
+      "title": "Appendix: Addition Experiments"
+    },
+    {
+      "startTime": 6045.025,
+      "title": "Appendix: Model Scalability"
+    },
+    {
+      "startTime": 6140.65,
+      "title": "Appendix: Adaptive Multiscale Modeling"
+    },
+    {
+      "startTime": 6365.35,
+      "title": "Appendix: Standard Deviations"
+    },
+    {
+      "startTime": 6600.95,
+      "title": "Appendix: Full Efficiency Analysis"
+    }
+  ]
+}

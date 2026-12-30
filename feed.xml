@@ -29,6 +29,234 @@
       type="application/rss+xml"/>
 
     <item>
+      <title>Transolver: A Fast Transformer Solver for PDEs on General Geometries (arXiv:2402.02366v1)</title>
+      <guid isPermaLink="false">arxiv-2402.02366v1</guid>
+      <pubDate>Wed, 30 Dec 2026 19:53:14 GMT</pubDate>
+      <link>https://primo909.github.io/paper-audiobook/episodes/transolver-a-fast-transformer-solver-for-pdes-on-general-geometries-8ab2ae61/</link>
+
+      <!-- Episode audio MP3 -->
+      <enclosure
+        url="https://primo909.github.io/paper-audiobook/episodes/transolver-a-fast-transformer-solver-for-pdes-on-general-geometries-8ab2ae61/audio.mp3"
+        length="83907451"
+        type="audio/mpeg"/>
+
+      <!-- Duration measured from MP3 -->
+      <itunes:duration>01:56:32</itunes:duration>
+
+      <!-- Podcasting 2.0 external chapters -->
+      <podcast:chapters
+        url="https://primo909.github.io/paper-audiobook/episodes/transolver-a-fast-transformer-solver-for-pdes-on-general-geometries-8ab2ae61/chapters.json"
+        type="application/json+chapters"/>
+
+      <!-- Podlove Simple Chapters (supported natively by AntennaPod) -->
+      <psc:chapters version="1.2">
+        <psc:chapter start="00:00:00.000" title="Paper information (0%–0.2%)" />
+        <psc:chapter start="00:00:11.150" title="Opening (0.2%–0.4%)" />
+        <psc:chapter start="00:00:31.000" title="Abstract (0.4%–1.6%)" />
+        <psc:chapter start="00:01:53.625" title="Introduction (1.6%–7%)" />
+        <psc:chapter start="00:08:09.925" title="Neural PDE Solvers (7%–11.7%)" />
+        <psc:chapter start="00:13:36.125" title="Geometric Deep Learning (11.7%–12.5%)" />
+        <psc:chapter start="00:14:35.300" title="Method (12.5%–13.9%)" />
+        <psc:chapter start="00:16:09.525" title="Learning Physics-Aware Tokens (13.9%–19.2%)" />
+        <psc:chapter start="00:22:24.825" title="Transolver (19.2%–25.4%)" />
+        <psc:chapter start="00:29:37.250" title="Experiments (25.4%–33%)" />
+        <psc:chapter start="00:38:27.700" title="Main Results (33%–44.5%)" />
+        <psc:chapter start="00:51:52.000" title="Model Analysis (44.5%–47.6%)" />
+        <psc:chapter start="00:55:28.425" title="Conclusions (47.6%–62.6%)" />
+        <psc:chapter start="01:12:55.100" title="Appendix: Implementation Details (62.6%–64.3%)" />
+        <psc:chapter start="01:14:59.150" title="Appendix: Benchmarks (64.3%–70.4%)" />
+        <psc:chapter start="01:22:05.150" title="Appendix: Metrics (70.4%–73.4%)" />
+        <psc:chapter start="01:25:32.650" title="Appendix: Implementations (73.4%–80%)" />
+        <psc:chapter start="01:33:11.000" title="Appendix: Full Ablations (80%–82.9%)" />
+        <psc:chapter start="01:36:35.700" title="Appendix: Addition Visualizations (82.9%–83.1%)" />
+        <psc:chapter start="01:36:48.625" title="Appendix: Learned Slices (83.1%–85.8%)" />
+        <psc:chapter start="01:39:58.950" title="Appendix: Showcases (85.8%–86.3%)" />
+        <psc:chapter start="01:40:36.075" title="Appendix: Addition Experiments (86.3%–86.5%)" />
+        <psc:chapter start="01:40:45.025" title="Appendix: Model Scalability (86.5%–87.8%)" />
+        <psc:chapter start="01:42:20.650" title="Appendix: Adaptive Multiscale Modeling (87.8%–91%)" />
+        <psc:chapter start="01:46:05.350" title="Appendix: Standard Deviations (91%–94.4%)" />
+        <psc:chapter start="01:50:00.950" title="Appendix: Full Efficiency Analysis (94.4%–100%)" />
+      </psc:chapters>
+
+      <description><![CDATA[
+        <p><strong>Authors:</strong> Haixu Wu, Huakun Luo, Haowen Wang, Jianmin Wang, Mingsheng Long</p>
+        <p><strong>Source:</strong> <a href="https://arxiv.org/html/2402.02366v1">arXiv:2402.02366v1 (HTML)</a> | <a href="https://arxiv.org/abs/2402.02366v1">Abstract</a></p>
+
+        <h3>Summary</h3>
+        <p><a href="https://primo909.github.io/paper-audiobook/episodes/transolver-a-fast-transformer-solver-for-pdes-on-general-geometries-8ab2ae61/">Listen with chapter navigation</a></p>
+        <h1>Transolver: A Fast Transformer Solver for PDEs on General Geometries</h1>
+        <p><strong>Authors:</strong> Haixu Wu, Huakun Luo, Haowen Wang, Jianmin Wang, Mingsheng Long <strong>Date:</strong> 2024-02-04T06:37:38Z <strong>Version:</strong> 2402.02366v1 <strong>DOI:</strong> Not supplied <strong>Original paper:</strong> https://arxiv.org/abs/2402.02366v1</p>
+        <h2>Citation</h2>
+        <p>Haixu Wu, Huakun Luo, Haowen Wang, Jianmin Wang, Mingsheng Long. Transolver: A Fast Transformer Solver for PDEs on General Geometries. 2024-02-04T06:37:38Z. Version: 2402.02366v1. Source: https://arxiv.org/abs/2402.02366v1.</p>
+        <h2>Audio adaptation</h2>
+        <p>Audio adaptation prepared from the original paper text; mathematical notation is rendered as speech. Engine: kokoro. Voice: af_heart. Speed: 0.95.</p>
+        <h2>Duration</h2>
+        <p>Total duration: 01:56:32.050 Duration without appendix: 01:12:55.100 Appendix duration: 00:43:36.950</p>
+        <h2>Original abstract (verbatim)</h2>
+        <p>``<code>text Transformers have empowered many milestones across various fields and have recently been applied to solve partial differential equations (PDEs). However, since PDEs are typically discretized into large-scale meshes with complex geometries, it is challenging for Transformers to capture intricate physical correlations directly from massive individual points. Going beyond superficial and unwieldy meshes, we present Transolver based on a more foundational idea, which is learning intrinsic physical states hidden behind discretized geometries. Specifically, we propose a new Physics-Attention to adaptively split the discretized domain into a series of learnable slices of flexible shapes, where mesh points under similar physical states will be ascribed to the same slice. By calculating attention to physics-aware tokens encoded from slices, Transovler can effectively capture intricate physical correlations under complex geometrics, which also empowers the solver with endogenetic geometry-general modeling capacity and can be efficiently computed in linear complexity. Transolver achieves consistent state-of-the-art with 22\% relative gain across six standard benchmarks and also excels in large-scale industrial simulations, including car and airfoil designs. </code>``</p>
+        <h2>Chapters</h2>
+        <ul>
+        <li>- 00:00:00.000  Paper information</li>
+        <li>- 00:00:11.150  Opening</li>
+        <li>- 00:00:31.000  Abstract</li>
+        <li>- 00:01:53.625  Introduction</li>
+        <li>- 00:08:09.925  Neural PDE Solvers</li>
+        <li>- 00:13:36.125  Geometric Deep Learning</li>
+        <li>- 00:14:35.300  Method</li>
+        <li>- 00:16:09.525  Learning Physics-Aware Tokens</li>
+        <li>- 00:22:24.825  Transolver</li>
+        <li>- 00:29:37.250  Experiments</li>
+        <li>- 00:38:27.700  Main Results</li>
+        <li>- 00:51:52.000  Model Analysis</li>
+        <li>- 00:55:28.425  Conclusions</li>
+        <li>- 01:12:55.100  Appendix: Implementation Details</li>
+        <li>- 01:14:59.150  Appendix: Benchmarks</li>
+        <li>- 01:22:05.150  Appendix: Metrics</li>
+        <li>- 01:25:32.650  Appendix: Implementations</li>
+        <li>- 01:33:11.000  Appendix: Full Ablations</li>
+        <li>- 01:36:35.700  Appendix: Addition Visualizations</li>
+        <li>- 01:36:48.625  Appendix: Learned Slices</li>
+        <li>- 01:39:58.950  Appendix: Showcases</li>
+        <li>- 01:40:36.075  Appendix: Addition Experiments</li>
+        <li>- 01:40:45.025  Appendix: Model Scalability</li>
+        <li>- 01:42:20.650  Appendix: Adaptive Multiscale Modeling</li>
+        <li>- 01:46:05.350  Appendix: Standard Deviations</li>
+        <li>- 01:50:00.950  Appendix: Full Efficiency Analysis</li>
+        </ul>
+        <h2>Local rights status</h2>
+        <p>Local output only. Public publication is withheld; podcast hosting is a later step. Publication rights require review: - Paper rights require consistent verified CC BY 4.0 evidence for this exact version and attribution - Unreviewed, unknown, conflicting or restrictive license evidence requires manual resolution - Unresolved model rights/provenance or model identity for Kokoro - Unresolved voice rights/provenance or model identity for af\_heart - Extraction warnings require review tied to the exact paper content digest</p>
+
+        <h3>Chapters (0% / 0.2% / 0.4% / 1.6% / 7% / 11.7% / 12.5% / 13.9% / 19.2% / 25.4% / 33% / 44.5% / 47.6% / 62.6% / 64.3% / 70.4% / 73.4% / 80% / 82.9% / 83.1% / 85.8% / 86.3% / 86.5% / 87.8% / 91% / 94.4%)</h3>
+        <ul>
+          <li><strong>00:00 (0%):</strong> Paper information</li>
+          <li><strong>00:11 (0.2%):</strong> Opening</li>
+          <li><strong>00:31 (0.4%):</strong> Abstract</li>
+          <li><strong>01:54 (1.6%):</strong> Introduction</li>
+          <li><strong>08:10 (7%):</strong> Neural PDE Solvers</li>
+          <li><strong>13:36 (11.7%):</strong> Geometric Deep Learning</li>
+          <li><strong>14:35 (12.5%):</strong> Method</li>
+          <li><strong>16:10 (13.9%):</strong> Learning Physics-Aware Tokens</li>
+          <li><strong>22:25 (19.2%):</strong> Transolver</li>
+          <li><strong>29:37 (25.4%):</strong> Experiments</li>
+          <li><strong>38:28 (33%):</strong> Main Results</li>
+          <li><strong>51:52 (44.5%):</strong> Model Analysis</li>
+          <li><strong>55:28 (47.6%):</strong> Conclusions</li>
+          <li><strong>01:12:55 (62.6%):</strong> Appendix: Implementation Details</li>
+          <li><strong>01:14:59 (64.3%):</strong> Appendix: Benchmarks</li>
+          <li><strong>01:22:05 (70.4%):</strong> Appendix: Metrics</li>
+          <li><strong>01:25:33 (73.4%):</strong> Appendix: Implementations</li>
+          <li><strong>01:33:11 (80%):</strong> Appendix: Full Ablations</li>
+          <li><strong>01:36:36 (82.9%):</strong> Appendix: Addition Visualizations</li>
+          <li><strong>01:36:49 (83.1%):</strong> Appendix: Learned Slices</li>
+          <li><strong>01:39:59 (85.8%):</strong> Appendix: Showcases</li>
+          <li><strong>01:40:36 (86.3%):</strong> Appendix: Addition Experiments</li>
+          <li><strong>01:40:45 (86.5%):</strong> Appendix: Model Scalability</li>
+          <li><strong>01:42:21 (87.8%):</strong> Appendix: Adaptive Multiscale Modeling</li>
+          <li><strong>01:46:05 (91%):</strong> Appendix: Standard Deviations</li>
+          <li><strong>01:50:01 (94.4%):</strong> Appendix: Full Efficiency Analysis</li>
+        </ul>
+
+        <h3>Figures</h3>
+        <p><img src="https://primo909.github.io/paper-audiobook/episodes/transolver-a-fast-transformer-solver-for-pdes-on-general-geometries-8ab2ae61/figure-001-d611402128dc.png" alt="Figure 1: Visualization of learned slices in Transolver. For each case, the leftmost subfigure is model input and the right shows learned slices. A brighter color indicates the mesh point is more ascribed to the corresponding slice. See Appendix &lt;ref&gt; for more visualizations." style="max-width:100%;" /></p>
+        <p>Figure 1: Visualization of learned slices in Transolver. For each case, the leftmost subfigure is model input and the right shows learned slices. A brighter color indicates the mesh point is more ascribed to the corresponding slice. See Appendix &lt;ref&gt; for more visualizations.</p>
+
+        <p><img src="https://primo909.github.io/paper-audiobook/episodes/transolver-a-fast-transformer-solver-for-pdes-on-general-geometries-8ab2ae61/figure-002-afc0ac898b1c.png" alt="Figure 2: Learning physics-aware tokens from Transolver slices." style="max-width:100%;" /></p>
+        <p>Figure 2: Learning physics-aware tokens from Transolver slices.</p>
+
+        <p><img src="https://primo909.github.io/paper-audiobook/episodes/transolver-a-fast-transformer-solver-for-pdes-on-general-geometries-8ab2ae61/figure-003-b02663674da5.png" alt="Figure 3: Overall design of Transolver layer, which replaces the standard attention with Physics-Attention. Each head encodes the input domain into a series of physics-aware tokens and then captures physical correlations under intricate geometrics by attention among tokens." style="max-width:100%;" /></p>
+        <p>Figure 3: Overall design of Transolver layer, which replaces the standard attention with Physics-Attention. Each head encodes the input domain into a series of physics-aware tokens and then captures physical correlations under intricate geometrics by attention among tokens.</p>
+
+        <p><img src="https://primo909.github.io/paper-audiobook/episodes/transolver-a-fast-transformer-solver-for-pdes-on-general-geometries-8ab2ae61/table-001-6ff9d30641f4.png" alt="Table 1: Summary of experiment benchmarks, which includes various geometrics. #Mesh records the size of discretized meshes." style="max-width:100%;" /></p>
+        <p>Table 1: Summary of experiment benchmarks, which includes various geometrics. #Mesh records the size of discretized meshes.</p>
+
+        <p><img src="https://primo909.github.io/paper-audiobook/episodes/transolver-a-fast-transformer-solver-for-pdes-on-general-geometries-8ab2ae61/table-002-1e91d68bae23.png" alt="Table 2: Performance comparison on standard benchmarks. Relative L2 is recorded. A smaller value indicates better performance. For clarity, the best result is in bold and the second best is underlined. Promotion refers to the relative error reduction w.r.t. the second best model (1-Our error/The second best error) on each benchmark. “/” means that the baseline cannot apply to this benchmark." style="max-width:100%;" /></p>
+        <p>Table 2: Performance comparison on standard benchmarks. Relative L2 is recorded. A smaller value indicates better performance. For clarity, the best result is in bold and the second best is underlined. Promotion refers to the relative error reduction w.r.t. the second best model (1-Our error/The second best error) on each benchmark. “/” means that the baseline cannot apply to this benchmark.</p>
+
+        <p><img src="https://primo909.github.io/paper-audiobook/episodes/transolver-a-fast-transformer-solver-for-pdes-on-general-geometries-8ab2ae61/figure-004-6e4f2c6024fb.png" alt="Figure 4: Car and airfoil design tasks. The key problem is to estimate the drag and lift force of a driving car or a flying airplane." style="max-width:100%;" /></p>
+        <p>Figure 4: Car and airfoil design tasks. The key problem is to estimate the drag and lift force of a driving car or a flying airplane.</p>
+
+        <p><img src="https://primo909.github.io/paper-audiobook/episodes/transolver-a-fast-transformer-solver-for-pdes-on-general-geometries-8ab2ae61/table-003-b10799b570c9.png" alt="Table 3: Performance comparison on practical design tasks. Both benchmarks are with unstructured mesh. In addition to the relative L2 of the surrounding (Volume) and surface (Surf) physics fields, the relative L2 of drag coefficient (C_D) and lift coefficient (C_L) is also recorded, along with their Spearman’s rank correlations ρ_D and ρ_L. A Spearman&#x27;s correlation close to 1 indicates better performance." style="max-width:100%;" /></p>
+        <p>Table 3: Performance comparison on practical design tasks. Both benchmarks are with unstructured mesh. In addition to the relative L2 of the surrounding (Volume) and surface (Surf) physics fields, the relative L2 of drag coefficient (C_D) and lift coefficient (C_L) is also recorded, along with their Spearman’s rank correlations ρ_D and ρ_L. A Spearman&#x27;s correlation close to 1 indicates better performance.</p>
+
+        <p><img src="https://primo909.github.io/paper-audiobook/episodes/transolver-a-fast-transformer-solver-for-pdes-on-general-geometries-8ab2ae61/table-004-e7acf4443118.png" alt="Table 4: Ablations on Physics-Attention. We experiment on two variants: changing the number of slices M and replacing the learnable slices with fixed regular squares in 4× 4 size (#Regular Squares). Efficiency is calculated on inputs with 1024 unstructured mesh points and batch size as 1. See Appendix &lt;ref&gt; for full ablations." style="max-width:100%;" /></p>
+        <p>Table 4: Ablations on Physics-Attention. We experiment on two variants: changing the number of slices M and replacing the learnable slices with fixed regular squares in 4× 4 size (#Regular Squares). Efficiency is calculated on inputs with 1024 unstructured mesh points and batch size as 1. See Appendix &lt;ref&gt; for full ablations.</p>
+
+        <p><img src="https://primo909.github.io/paper-audiobook/episodes/transolver-a-fast-transformer-solver-for-pdes-on-general-geometries-8ab2ae61/figure-005-519a771ebcc7.png" alt="Figure 5: Efficiency comparison on Elasticity (972 mesh points) and Shape-Net Car (32,186 mesh points). Metrics are measured on the batch size as 1 and one epoch contains 1000 iterations. The growth curves w.r.t. input mesh size are provided in Appendix &lt;ref&gt;." style="max-width:100%;" /></p>
+        <p>Figure 5: Efficiency comparison on Elasticity (972 mesh points) and Shape-Net Car (32,186 mesh points). Metrics are measured on the batch size as 1 and one epoch contains 1000 iterations. The growth curves w.r.t. input mesh size are provided in Appendix &lt;ref&gt;.</p>
+
+        <p><img src="https://primo909.github.io/paper-audiobook/episodes/transolver-a-fast-transformer-solver-for-pdes-on-general-geometries-8ab2ae61/figure-006-d7cece87f48e.png" alt="Figure 6: Physics-Attention visualization on Elasticity: (a) slice weights in the last layer of Transolver for both original and resampled meshes, (b) attention maps of the last layer in Transolver and Galerkin Transformer &lt;cit.&gt;. See Appendix &lt;ref&gt; for more visualizations." style="max-width:100%;" /></p>
+        <p>Figure 6: Physics-Attention visualization on Elasticity: (a) slice weights in the last layer of Transolver for both original and resampled meshes, (b) attention maps of the last layer in Transolver and Galerkin Transformer &lt;cit.&gt;. See Appendix &lt;ref&gt; for more visualizations.</p>
+
+        <p><img src="https://primo909.github.io/paper-audiobook/episodes/transolver-a-fast-transformer-solver-for-pdes-on-general-geometries-8ab2ae61/figure-007-c46c2fe1d301.png" alt="Figure 7: Case study on error maps of different models. Notably, Shape-Net Car requires to predict the surrounding velocity and surface pressure simultaneously. For clearness, we plot the error on volume and surface separately. See Appendix &lt;ref&gt; for more showcases." style="max-width:100%;" /></p>
+        <p>Figure 7: Case study on error maps of different models. Notably, Shape-Net Car requires to predict the surrounding velocity and surface pressure simultaneously. For clearness, we plot the error on volume and surface separately. See Appendix &lt;ref&gt; for more showcases.</p>
+
+        <p><img src="https://primo909.github.io/paper-audiobook/episodes/transolver-a-fast-transformer-solver-for-pdes-on-general-geometries-8ab2ae61/figure-008-4c740a49b841.png" alt="Figure 8: Model scalability on Darcy. We re-train the Transolver for PDEs on different (a) resolutions, (b) training samples and (c) model layers. See Appendix &lt;ref&gt; for full results on all benchmarks." style="max-width:100%;" /></p>
+        <p>Figure 8: Model scalability on Darcy. We re-train the Transolver for PDEs on different (a) resolutions, (b) training samples and (c) model layers. See Appendix &lt;ref&gt; for full results on all benchmarks.</p>
+
+        <p><img src="https://primo909.github.io/paper-audiobook/episodes/transolver-a-fast-transformer-solver-for-pdes-on-general-geometries-8ab2ae61/table-005-a3effa3c54c0.png" alt="Table 5: Summary of experiment benchmarks, where the first six datasets are from FNO &lt;cit.&gt; and geo-FNO &lt;cit.&gt;, Shape-Net Car is from &lt;cit.&gt; and preprocessed by &lt;cit.&gt;, and AirfRANS is from &lt;cit.&gt;. #Mesh records the size of discretized meshes. #Dataset is organized as the number of samples in training and test sets." style="max-width:100%;" /></p>
+        <p>Table 5: Summary of experiment benchmarks, where the first six datasets are from FNO &lt;cit.&gt; and geo-FNO &lt;cit.&gt;, Shape-Net Car is from &lt;cit.&gt; and preprocessed by &lt;cit.&gt;, and AirfRANS is from &lt;cit.&gt;. #Mesh records the size of discretized meshes. #Dataset is organized as the number of samples in training and test sets.</p>
+
+        <p><img src="https://primo909.github.io/paper-audiobook/episodes/transolver-a-fast-transformer-solver-for-pdes-on-general-geometries-8ab2ae61/table-006-8d8307f7884d.png" alt="Table 6: Training and model configurations of Transolver. Training configurations are directly from previous works without extra tuning &lt;cit.&gt;. Here ℒ_v and ℒ_s represent the loss on volume and surface fields respectively." style="max-width:100%;" /></p>
+        <p>Table 6: Training and model configurations of Transolver. Training configurations are directly from previous works without extra tuning &lt;cit.&gt;. Here ℒ_v and ℒ_s represent the loss on volume and surface fields respectively.</p>
+
+        <p><img src="https://primo909.github.io/paper-audiobook/episodes/transolver-a-fast-transformer-solver-for-pdes-on-general-geometries-8ab2ae61/table-007-c2cb82081904.png" alt="Table 7: Full ablations on Physics-Attention. We experiment on three variants: changing the number of slices M and replacing the learnable slices with fixed regular squares in the shape of 4× 4 (#Regular Squares). Efficiency is calculated on 1024 mesh points and batch size as 1. Since #Regular Squares cannot handle unstructured inputs, we omit its efficiency and performance on Elasticity." style="max-width:100%;" /></p>
+        <p>Table 7: Full ablations on Physics-Attention. We experiment on three variants: changing the number of slices M and replacing the learnable slices with fixed regular squares in the shape of 4× 4 (#Regular Squares). Efficiency is calculated on 1024 mesh points and batch size as 1. Since #Regular Squares cannot handle unstructured inputs, we omit its efficiency and performance on Elasticity.</p>
+
+        <p><img src="https://primo909.github.io/paper-audiobook/episodes/transolver-a-fast-transformer-solver-for-pdes-on-general-geometries-8ab2ae61/figure-009-1f0d28b346f3.png" alt="Figure 9: Visualization of learned slices on the Shape-Net Car benchmark (number of slices M=32). Note that this benchmark involves both volume and mesh geometrics and velocity-pressure joint modeling. For clarity, we only present the slice weights on the surface here. Thus, the sum of visualized weights could be smaller than 1." style="max-width:100%;" /></p>
+        <p>Figure 9: Visualization of learned slices on the Shape-Net Car benchmark (number of slices M=32). Note that this benchmark involves both volume and mesh geometrics and velocity-pressure joint modeling. For clarity, we only present the slice weights on the surface here. Thus, the sum of visualized weights could be smaller than 1.</p>
+
+        <p><img src="https://primo909.github.io/paper-audiobook/episodes/transolver-a-fast-transformer-solver-for-pdes-on-general-geometries-8ab2ae61/figure-010-81b491b752ab.png" alt="Figure 10: Visualization of learned slices on the original Airfoil benchmark (number of slices M=64)." style="max-width:100%;" /></p>
+        <p>Figure 10: Visualization of learned slices on the original Airfoil benchmark (number of slices M=64).</p>
+
+        <p><img src="https://primo909.github.io/paper-audiobook/episodes/transolver-a-fast-transformer-solver-for-pdes-on-general-geometries-8ab2ae61/figure-011-6629e809fb8d.png" alt="Figure 11: Visualization of learned slices on the randomly resampled Airfoil benchmark (number of slices M=64)." style="max-width:100%;" /></p>
+        <p>Figure 11: Visualization of learned slices on the randomly resampled Airfoil benchmark (number of slices M=64).</p>
+
+        <p><img src="https://primo909.github.io/paper-audiobook/episodes/transolver-a-fast-transformer-solver-for-pdes-on-general-geometries-8ab2ae61/figure-012-af0f1af75ce3.png" alt="Figure 12: Visualization of learned slices on the original Pipe benchmark (number of slices M=64)." style="max-width:100%;" /></p>
+        <p>Figure 12: Visualization of learned slices on the original Pipe benchmark (number of slices M=64).</p>
+
+        <p><img src="https://primo909.github.io/paper-audiobook/episodes/transolver-a-fast-transformer-solver-for-pdes-on-general-geometries-8ab2ae61/figure-013-b8a464ea8804.png" alt="Figure 13: Visualization of learned slices on the randomly resampled Pipe benchmark (number of slices M=64)." style="max-width:100%;" /></p>
+        <p>Figure 13: Visualization of learned slices on the randomly resampled Pipe benchmark (number of slices M=64).</p>
+
+        <p><img src="https://primo909.github.io/paper-audiobook/episodes/transolver-a-fast-transformer-solver-for-pdes-on-general-geometries-8ab2ae61/figure-014-7faad68cb302.png" alt="Figure 14: Visualization of learned slices on the original Navier-Stokes benchmark (number of slices M=32)." style="max-width:100%;" /></p>
+        <p>Figure 14: Visualization of learned slices on the original Navier-Stokes benchmark (number of slices M=32).</p>
+
+        <p><img src="https://primo909.github.io/paper-audiobook/episodes/transolver-a-fast-transformer-solver-for-pdes-on-general-geometries-8ab2ae61/figure-015-85cddc63ff34.png" alt="Figure 15: Visualization of learned slices on the randomly resampled Navier-Stokes benchmark (number of slices M=32)." style="max-width:100%;" /></p>
+        <p>Figure 15: Visualization of learned slices on the randomly resampled Navier-Stokes benchmark (number of slices M=32).</p>
+
+        <p><img src="https://primo909.github.io/paper-audiobook/episodes/transolver-a-fast-transformer-solver-for-pdes-on-general-geometries-8ab2ae61/figure-016-6300d9c191e4.png" alt="Figure 16: Visualization of learned slices on the original Darcy benchmark (number of slices M=64)." style="max-width:100%;" /></p>
+        <p>Figure 16: Visualization of learned slices on the original Darcy benchmark (number of slices M=64).</p>
+
+        <p><img src="https://primo909.github.io/paper-audiobook/episodes/transolver-a-fast-transformer-solver-for-pdes-on-general-geometries-8ab2ae61/figure-017-d4faedc10cfe.png" alt="Figure 17: Visualization of learned slices on the randomly resampled Darcy benchmark (number of slices M=64)." style="max-width:100%;" /></p>
+        <p>Figure 17: Visualization of learned slices on the randomly resampled Darcy benchmark (number of slices M=64).</p>
+
+        <p><img src="https://primo909.github.io/paper-audiobook/episodes/transolver-a-fast-transformer-solver-for-pdes-on-general-geometries-8ab2ae61/figure-018-8068323ad7fd.png" alt="Figure 18: Showcase comparison with the previous best models: LSM and GNOT. Both prediction results and error maps are provided." style="max-width:100%;" /></p>
+        <p>Figure 18: Showcase comparison with the previous best models: LSM and GNOT. Both prediction results and error maps are provided.</p>
+
+        <p><img src="https://primo909.github.io/paper-audiobook/episodes/transolver-a-fast-transformer-solver-for-pdes-on-general-geometries-8ab2ae61/figure-019-a567e95ef042.png" alt="Figure 19: Parameter scalability on six standard benchmarks, where we gradually increase the number of model layers from 8 to 40." style="max-width:100%;" /></p>
+        <p>Figure 19: Parameter scalability on six standard benchmarks, where we gradually increase the number of model layers from 8 to 40.</p>
+
+        <p><img src="https://primo909.github.io/paper-audiobook/episodes/transolver-a-fast-transformer-solver-for-pdes-on-general-geometries-8ab2ae61/figure-020-2206e0c9fc72.png" alt="Figure 20: Illustration of adaptive multiscale modeling in Transolver. In addition to the official configuration that all Transolver layers share the same number of slices, we also provide the multiscale configuration where the last 4 layers only use half slices w.r.t first 4 layers." style="max-width:100%;" /></p>
+        <p>Figure 20: Illustration of adaptive multiscale modeling in Transolver. In addition to the official configuration that all Transolver layers share the same number of slices, we also provide the multiscale configuration where the last 4 layers only use half slices w.r.t first 4 layers.</p>
+
+        <p><img src="https://primo909.github.io/paper-audiobook/episodes/transolver-a-fast-transformer-solver-for-pdes-on-general-geometries-8ab2ae61/table-008-20e65c4fcb74.png" alt="Table 8: Comparison between official and multiscale configuration. Efficiency is
+calculated on 1024 mesh points and batch size as 1." style="max-width:100%;" /></p>
+        <p>Table 8: Comparison between official and multiscale configuration. Efficiency is
+calculated on 1024 mesh points and batch size as 1.</p>
+
+        <p><img src="https://primo909.github.io/paper-audiobook/episodes/transolver-a-fast-transformer-solver-for-pdes-on-general-geometries-8ab2ae61/table-009-2cd03429f34e.png" alt="Table 9: Standard deviations of Transolver on all experiments. For clarity, we also list the performance of the second-best model. Especially, for Shape-Net Car and AirfRANS, standard deviations on Spearman&#x27;s rank correlations of drag or lift coefficients are provided." style="max-width:100%;" /></p>
+        <p>Table 9: Standard deviations of Transolver on all experiments. For clarity, we also list the performance of the second-best model. Especially, for Shape-Net Car and AirfRANS, standard deviations on Spearman&#x27;s rank correlations of drag or lift coefficients are provided.</p>
+
+        <p><img src="https://primo909.github.io/paper-audiobook/episodes/transolver-a-fast-transformer-solver-for-pdes-on-general-geometries-8ab2ae61/table-010-62c9cdd674a7.png" alt="Table 10: Model efficiency comparison in Elasticity (Relative L2) and Shape-Net Car (ρ_D), where we select five Transformer-based methods that can be applied to unstructured meshes. Efficiency is evaluated on inputs of different meshes during training. Running time is measured by the time to complete one epoch, which contains 10^3 iterations. “/” indicates the baseline will fail in this benchmark." style="max-width:100%;" /></p>
+        <p>Table 10: Model efficiency comparison in Elasticity (Relative L2) and Shape-Net Car (ρ_D), where we select five Transformer-based methods that can be applied to unstructured meshes. Efficiency is evaluated on inputs of different meshes during training. Running time is measured by the time to complete one epoch, which contains 10^3 iterations. “/” indicates the baseline will fail in this benchmark.</p>
+
+        <p><img src="https://primo909.github.io/paper-audiobook/episodes/transolver-a-fast-transformer-solver-for-pdes-on-general-geometries-8ab2ae61/figure-021-4cdeea1fdd4b.png" alt="Figure 21: The growth curves of Transformer-based models w.r.t. the size of input mesh, where the batch size is set as 1. We record the running time and the GPU memory under different mesh points N, which range from 2^10 to 2^15." style="max-width:100%;" /></p>
+        <p>Figure 21: The growth curves of Transformer-based models w.r.t. the size of input mesh, where the batch size is set as 1. We record the running time and the GPU memory under different mesh points N, which range from 2^10 to 2^15.</p>
+
+        <p><a href="https://primo909.github.io/paper-audiobook/">Paper Audiobook feed &amp; subscription page</a></p>
+      ]]></description>
+    </item>
+
+    <item>
       <title>Learning to Simulate Complex Physics with Graph Networks (arXiv:2002.09405v2)</title>
       <guid isPermaLink="false">arxiv-2002.09405v2</guid>
       <pubDate>Wed, 30 Dec 2026 12:00:00 GMT</pubDate>
@@ -185,27 +413,27 @@
         <p>Figure 1: Rollouts of our GNS model for our Water-3D, Goop-3D and Sand-3D datasets. It learns to simulate rich materials at resolutions sufficient for high-quality rendering [video].</p>
 
         <p><img src="https://primo909.github.io/paper-audiobook/episodes/2020_09_14_learning_to_simulate_complex_physics/figure-002-1fd3058d3363.png" alt="Figure 2: (a) Our GNS predicts future states represented as particles using its learned dynamics model, d_θ, and a fixed update procedure.
-
+  
   (b) The d_θ uses an “encode-process-decode” scheme, which computes dynamics information, Y, from input state, X.
-
-  (c) The  constructs latent graph, G^0, from the input state, X.
-
-  (d) The  performs M rounds of learned message-passing over the latent graphs, G^0, …, G^M.
-
+  
+  (c) The  constructs latent graph, G^0, from the input state, X. 
+  
+  (d) The  performs M rounds of learned message-passing over the latent graphs, G^0, …, G^M. 
+  
   (e) The  extracts dynamics information, Y, from the final latent graph, G^M." style="max-width:100%;" /></p>
         <p>Figure 2: (a) Our GNS predicts future states represented as particles using its learned dynamics model, d_θ, and a fixed update procedure.
-
+  
   (b) The d_θ uses an “encode-process-decode” scheme, which computes dynamics information, Y, from input state, X.
-
-  (c) The  constructs latent graph, G^0, from the input state, X.
-
-  (d) The  performs M rounds of learned message-passing over the latent graphs, G^0, …, G^M.
-
+  
+  (c) The  constructs latent graph, G^0, from the input state, X. 
+  
+  (d) The  performs M rounds of learned message-passing over the latent graphs, G^0, …, G^M. 
+  
   (e) The  extracts dynamics information, Y, from the final latent graph, G^M.</p>
 
-        <p><img src="https://primo909.github.io/paper-audiobook/episodes/2020_09_14_learning_to_simulate_complex_physics/table-001-1d2f8e5e30cc.png" alt="Table 1: List of maximum number of particles N, sequence length K, and
+        <p><img src="https://primo909.github.io/paper-audiobook/episodes/2020_09_14_learning_to_simulate_complex_physics/table-001-1d2f8e5e30cc.png" alt="Table 1: List of maximum number of particles N, sequence length K, and 
 quantitative model accuracy (MSE) on the held-out test set. All domain names are also hyperlinks to the video website &lt;https://sites.google.com/view/learning-to-simulate&gt;." style="max-width:100%;" /></p>
-        <p>Table 1: List of maximum number of particles N, sequence length K, and
+        <p>Table 1: List of maximum number of particles N, sequence length K, and 
 quantitative model accuracy (MSE) on the held-out test set. All domain names are also hyperlinks to the video website &lt;https://sites.google.com/view/learning-to-simulate&gt;.</p>
 
         <p><img src="https://primo909.github.io/paper-audiobook/episodes/2020_09_14_learning_to_simulate_complex_physics/figure-003-693957c3ceb1.png" alt="Figure 3: We can simulate many materials, from (a) Goop over (b) Water to (c) Sand, and (d) their interaction with rigid obstacles (WaterRamps). We can even train a single model on (e) multiple materials and their interaction (MultiMaterial). We applied pre-trained models on several out-of-distribution tasks, involving (f) high-res turbulence (trained on WaterRamps), (g) multi-material interactions with unseen objects (trained on MultiMaterial), and (h) generalizing on significantly larger domains (trained on WaterRamps). In the two bottom rows, we show a comparison of our model&#x27;s prediction with the ground truth on the final frame for goop and sand, and on a representative mid-trajectory frame for water." style="max-width:100%;" /></p>
