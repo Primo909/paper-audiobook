@@ -1,0 +1,98 @@
+{
+  "dpi": 180,
+  "paper_source_sha256": "5bb66189fddda2c9116e9a8a1b3239d84c3ffea805033aa9d3d1294534618e0d",
+  "source_sha256": "5bb66189fddda2c9116e9a8a1b3239d84c3ffea805033aa9d3d1294534618e0d",
+  "version": 1,
+  "visuals": [
+    {
+      "caption": "Figure 1: Rollouts of our GNS model for our Water-3D, Goop-3D and Sand-3D datasets. It learns to simulate rich materials at resolutions sufficient for high-quality rendering [video].",
+      "kind": "figure",
+      "label": "fig:teaser",
+      "path": "figure-001-480dc0d38dd2.png",
+      "rendered_from": "latex",
+      "sha256": "480dc0d38dd29fdf892ddcb5976e3826ce22de221fef0a75edd24a861c5762a1",
+      "title": "Figure 1"
+    },
+    {
+      "caption": "Figure 2: (a) Our GNS predicts future states represented as particles using its learned dynamics model, d_θ, and a fixed update procedure.\n  \n  (b) The d_θ uses an “encode-process-decode” scheme, which computes dynamics information, Y, from input state, X.\n  \n  (c) The  constructs latent graph, G^0, from the input state, X. \n  \n  (d) The  performs M rounds of learned message-passing over the latent graphs, G^0, …, G^M. \n  \n  (e) The  extracts dynamics information, Y, from the final latent graph, G^M.",
+      "kind": "figure",
+      "label": "fig:schematic",
+      "path": "figure-002-1fd3058d3363.png",
+      "rendered_from": "latex",
+      "sha256": "1fd3058d336362cdf56737e0051329b5a9b46bd5a6f5fc315a6532051567203c",
+      "title": "Figure 2"
+    },
+    {
+      "caption": "Table 1: List of maximum number of particles N, sequence length K, and \nquantitative model accuracy (MSE) on the held-out test set. All domain names are also hyperlinks to the video website <https://sites.google.com/view/learning-to-simulate>.",
+      "kind": "table",
+      "label": "fig:mse",
+      "path": "table-001-1d2f8e5e30cc.png",
+      "rendered_from": "latex",
+      "sha256": "1d2f8e5e30cc3a7711fb1f8967a580aec358872182f498f9fe7e129c19444241",
+      "title": "Table 1"
+    },
+    {
+      "caption": "Figure 3: We can simulate many materials, from (a) Goop over (b) Water to (c) Sand, and (d) their interaction with rigid obstacles (WaterRamps). We can even train a single model on (e) multiple materials and their interaction (MultiMaterial). We applied pre-trained models on several out-of-distribution tasks, involving (f) high-res turbulence (trained on WaterRamps), (g) multi-material interactions with unseen objects (trained on MultiMaterial), and (h) generalizing on significantly larger domains (trained on WaterRamps). In the two bottom rows, we show a comparison of our model's prediction with the ground truth on the final frame for goop and sand, and on a representative mid-trajectory frame for water.",
+      "kind": "figure",
+      "label": "fig:materials",
+      "path": "figure-003-693957c3ceb1.png",
+      "rendered_from": "latex",
+      "sha256": "693957c3ceb1599cd9223e90eef8c1b99f8cabc6f6a8a500f425f31e6b64ea10",
+      "title": "Figure 3"
+    },
+    {
+      "caption": "Figure 4: (left) Effect of different ablations (grey) against our model (red) on the one-step error (a,c,e,g,i) and the rollout error (b,d,f,h,j). Bars show the median seed performance averaged across the entire Goop test dataset. Error bars display lower and higher quartiles, and are shown for the default parameters. (right) Comparison of average performance of our GNS model to CConv. (k,l) Qualitative comparison between GNS (k) and CConv (l) in BoxBath after 50 rollout steps (video link). (m) Quantitative comparison of our GNS model (red) to the CConv model (grey) across the test set . For our model, we trained one or more seeds using the same set of hyper-parameters and show results for all seeds. For the CConv model we ran several variations including different radius sizes, noise levels, and number of unroll steps during training, and show the result for the best seed. Errors bars show the standard error of the mean across all of the trajectories in the test set (95% confidence level).",
+      "kind": "figure",
+      "label": "fig:main_ablations",
+      "path": "figure-004-78f8b12fc535.png",
+      "rendered_from": "latex",
+      "sha256": "78f8b12fc535018846265ee590889cfcf9158027aa09e93b672f32a3ce7cf5cc",
+      "title": "Figure 4"
+    },
+    {
+      "caption": "Figure 5: Additional ablations (grey) on the Goop dataset compared to our default model (red). Error bars display lower and higher quartiles, and are shown for the default parameters. The same vertical limits from fig:main_ablations are reused for easier qualitative scale comparison.",
+      "kind": "figure",
+      "label": "supp:fig:other_ablations",
+      "path": "figure-005-36688eeb6997.png",
+      "rendered_from": "latex",
+      "sha256": "36688eeb69973679929aa5cf6d4216ad35b1e581242a9f1365f8b4a44d1199f1",
+      "title": "Figure 5"
+    },
+    {
+      "caption": "Figure 6: Noise-related training variations (grey) on the Goop dataset compared to our default model (red). Error bars display lower and higher quartiles, and are shown for the default parameters. The same vertical limits from fig:main_ablations are reused for easier qualitative scale comparison.",
+      "kind": "figure",
+      "label": "supp:fig:noise_ablations",
+      "path": "figure-006-41ce2f5f2a6b.png",
+      "rendered_from": "latex",
+      "sha256": "41ce2f5f2a6b12fc8a25c3757b281dbb9be425eb5f4749495476c70a6dd1bd28",
+      "title": "Figure 6"
+    },
+    {
+      "caption": "Figure 7: Rollout error of one of our models as a function of time for water, sand and goop, using MSE, Optimal transport and MMD as metrics. Figures show curves for 3 trajectories in the evaluation datasets (colored curves). MSE tends to grow as function of time due to the chaotic character of the systems. Optimal transport and MMD, which are invariant to particle permutations, tend to decrease for Water and Sand towards the end of the rollout as they equilibrate towards a single consistent group of particles, due to the lower friction/viscosity. For Goop, which can remain in separate clusters in a chaotic manner, the Optimal Transport error can still be very high.",
+      "kind": "figure",
+      "label": "supp:fig:metrics_with_time",
+      "path": "figure-007-a3722295ef5f.png",
+      "rendered_from": "latex",
+      "sha256": "a3722295ef5fc6b3dbc3018d7ddb15f287cc515fb8935694cbd541c6be45f79d",
+      "title": "Figure 7"
+    },
+    {
+      "caption": "Figure 8: Effect of different ablations on Optimal Transport (top) and Maximum Mean Discrepancy (bottom) rollout errors. Bars show the median seed performance averaged across the entire test dataset. Error bars display lower and higher quartiles, and are shown for the default parameters.",
+      "kind": "figure",
+      "label": "fig:main_ablations_distributional",
+      "path": "figure-008-29314e097538.png",
+      "rendered_from": "latex",
+      "sha256": "29314e0975389e673e4de59d5cca9fb0c3a3d8fcf080da2896cac8a6858cf9e3",
+      "title": "Figure 8"
+    },
+    {
+      "caption": "Figure 9: Rollout and one-step error as a function of the friction angle in the Continuous domain. Regions highlighted in red correspond to values of the friction angle not observed during training. Our results show that a model trained in the [0^∘, 30^∘] and [55^∘, 80^∘] ranges can produce good predictions across all friction angles (see also videos), with only marginally higher errors in the [30^∘, 55^∘] range that was not seen during training. Note that the dynamics at very low and very high friction angles are simply more complicated and harder to learn, hence the higher error.",
+      "kind": "figure",
+      "label": "fig:continuous_generalization",
+      "path": "figure-009-7ae51ddd1bb0.png",
+      "rendered_from": "latex",
+      "sha256": "7ae51ddd1bb03b88b443ae796dc90469bdd7122d889eca33b2a6e66e20c975c6",
+      "title": "Figure 9"
+    }
+  ]
+}

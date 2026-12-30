@@ -1,9 +1,16 @@
 {
-  "title": "Learning to Simulate Complex Physics with Graph Networks",
+  "arxiv_abs_url": "https://arxiv.org/abs/2002.09405v2",
+  "arxiv_html_url": "https://arxiv.org/html/2002.09405v2",
   "arxiv_id": "2002.09405v2",
-  "paper_date": "2020-09-14",
-  "guid": "arxiv-2002.09405v2",
-  "pub_date": "Wed, 30 Dec 2026 12:00:00 GMT",
+  "audio": {
+    "chapters_source": "metadata",
+    "duration_seconds": 6686.925,
+    "length_bytes": 80246509,
+    "local_path": "audio.mp3",
+    "mime_type": "audio/mpeg",
+    "placeholder": false,
+    "url": null
+  },
   "authors": [
     "Alvaro Sanchez-Gonzalez",
     "Jonathan Godwin",
@@ -12,68 +19,225 @@
     "Jure Leskovec",
     "Peter W. Battaglia"
   ],
-  "arxiv_html_url": "https://arxiv.org/html/2002.09405v2",
-  "arxiv_abs_url": "https://arxiv.org/abs/2002.09405v2",
-  "audio": {
-    "local_path": null,
-    "url": "https://dn710802.ca.archive.org/0/items/memory_rm_librivox/memoryhowtouseit_01_atkinson.mp3",
-    "mime_type": "audio/mpeg",
-    "length_bytes": 12000000,
-    "duration_seconds": 1200,
-    "chapters_source": "auto",
-    "placeholder": true
-  },
-  "chapters_file": "chapters.json",
   "chapters": [
     {
-      "title": "Intro",
-      "start_pct": 0.0,
-      "description": "motivation, particle-based simulation, and GNS overview"
+      "start_time": 0.0,
+      "title": "Paper information"
     },
     {
-      "title": "Body",
-      "start_pct": 0.15,
-      "description": "Encoder-Processor-Decoder architecture, experiments, and ablations"
+      "start_time": 12.25,
+      "title": "Opening"
     },
     {
-      "title": "End",
-      "start_pct": 0.75,
-      "description": "generalization, limitations, and conclusions"
+      "start_time": 47.849999999999994,
+      "title": "Abstract"
+    },
+    {
+      "start_time": 118.52499999999999,
+      "title": "Opening"
+    },
+    {
+      "start_time": 175.825,
+      "title": "Introduction"
+    },
+    {
+      "start_time": 307.625,
+      "title": "Related Work"
+    },
+    {
+      "start_time": 544.4,
+      "title": "General Learnable Simulation"
+    },
+    {
+      "start_time": 706.9,
+      "title": "Simulation as Message-Passing on a Graph"
+    },
+    {
+      "start_time": 991.1999999999998,
+      "title": "Experimental Methods"
+    },
+    {
+      "start_time": 1002.1999999999998,
+      "title": "Physical Domains"
+    },
+    {
+      "start_time": 1125.8249999999998,
+      "title": "GNS Implementation Details"
+    },
+    {
+      "start_time": 1482.4999999999998,
+      "title": "Training"
+    },
+    {
+      "start_time": 1702.9749999999997,
+      "title": "Evaluation"
+    },
+    {
+      "start_time": 1896.5249999999996,
+      "title": "Results"
+    },
+    {
+      "start_time": 1992.7249999999997,
+      "title": "Simulating Complex Materials"
+    },
+    {
+      "start_time": 2154.5249999999996,
+      "title": "Multiple Interacting Materials"
+    },
+    {
+      "start_time": 2285.7499999999995,
+      "title": "Generalization"
+    },
+    {
+      "start_time": 2435.325,
+      "title": "Key Architectural Choices"
+    },
+    {
+      "start_time": 2636.925,
+      "title": "Comparisons to Previous Models"
+    },
+    {
+      "start_time": 2808.8750000000005,
+      "title": "Conclusion"
+    },
+    {
+      "start_time": 2899.9,
+      "title": "Acknowledgements"
+    },
+    {
+      "start_time": 3635.500000000001,
+      "title": "Appendix: Supplementary GNS Model Details"
+    },
+    {
+      "start_time": 3994.775,
+      "title": "Appendix: Physical Domains"
+    },
+    {
+      "start_time": 4204.475,
+      "title": "Appendix: Implementation Details"
+    },
+    {
+      "start_time": 4379.474999999999,
+      "title": "Appendix: Training"
+    },
+    {
+      "start_time": 4725.325,
+      "title": "Appendix: Distributional Evaluation Metrics"
+    },
+    {
+      "start_time": 4804.05,
+      "title": "Appendix: Architectural Choices with Minor Impact on Performance"
+    },
+    {
+      "start_time": 4989.25,
+      "title": "Appendix: Noise-Related Training Parameters"
+    },
+    {
+      "start_time": 5260.749999999999,
+      "title": "Appendix: Distributional Evaluation Metrics"
+    },
+    {
+      "start_time": 5317.299999999999,
+      "title": "Appendix: Quantitative Results on all Datasets"
+    },
+    {
+      "start_time": 5552.0999999999985,
+      "title": "Appendix: Inference Times"
+    },
+    {
+      "start_time": 5968.4,
+      "title": "Appendix: Example Failure Cases"
+    },
+    {
+      "start_time": 6047.775,
+      "title": "Appendix: Continuous Convolution (CConv)"
+    },
+    {
+      "start_time": 6605.425,
+      "title": "Appendix: DPI"
     }
   ],
+  "chapters_file": "chapters.json",
   "figures": [
     {
-      "src": "figure-1.png",
-      "alt": "Figure 1: GNS Rollouts",
-      "caption_html": "<em>Figure 1.</em> Rollouts of our GNS model for our Water-3D, Goop-3D and Sand-3D datasets. It learns to simulate rich materials at resolutions sufficient for high-quality rendering."
+      "alt": "Figure 1: Rollouts of our GNS model for our Water-3D, Goop-3D and Sand-3D datasets. It learns to simulate rich materials at resolutions sufficient for high-quality rendering [video].",
+      "caption_html": "Figure 1: Rollouts of our GNS model for our Water-3D, Goop-3D and Sand-3D datasets. It learns to simulate rich materials at resolutions sufficient for high-quality rendering [video].",
+      "src": "figure-001-480dc0d38dd2.png"
     },
     {
-      "src": "figure-2.png",
-      "alt": "Figure 2: GNS Architecture",
-      "caption_html": "<em>Figure 2.</em> <strong>(a)</strong> Our GNS predicts future states represented as particles using its learned dynamics model, <em>d<sub>&theta;</sub></em>, and a fixed update procedure. <strong>(b)</strong> The <em>d<sub>&theta;</sub></em> uses an &ldquo;encode-process-decode&rdquo; scheme, which computes dynamics information, <em>Y</em>, from input state, <em>X</em>. <strong>(c)</strong> The Encoder constructs latent graph, <em>G</em><sup>0</sup>, from the input state, <em>X</em>. <strong>(d)</strong> The Processor performs <em>M</em> rounds of learned message-passing over the latent graphs, <em>G</em><sup>0</sup>, &hellip;, <em>G<sup>M</sup></em>. <strong>(e)</strong> The Decoder extracts dynamics information, <em>Y</em>, from the final latent graph, <em>G<sup>M</sup></em>."
+      "alt": "Figure 2: (a) Our GNS predicts future states represented as particles using its learned dynamics model, d_θ, and a fixed update procedure.\n  \n  (b) The d_θ uses an “encode-process-decode” scheme, which computes dynamics information, Y, from input state, X.\n  \n  (c) The  constructs latent graph, G^0, from the input state, X. \n  \n  (d) The  performs M rounds of learned message-passing over the latent graphs, G^0, …, G^M. \n  \n  (e) The  extracts dynamics information, Y, from the final latent graph, G^M.",
+      "caption_html": "Figure 2: (a) Our GNS predicts future states represented as particles using its learned dynamics model, d_θ, and a fixed update procedure.\n  \n  (b) The d_θ uses an “encode-process-decode” scheme, which computes dynamics information, Y, from input state, X.\n  \n  (c) The  constructs latent graph, G^0, from the input state, X. \n  \n  (d) The  performs M rounds of learned message-passing over the latent graphs, G^0, …, G^M. \n  \n  (e) The  extracts dynamics information, Y, from the final latent graph, G^M.",
+      "src": "figure-002-1fd3058d3363.png"
+    },
+    {
+      "alt": "Table 1: List of maximum number of particles N, sequence length K, and \nquantitative model accuracy (MSE) on the held-out test set. All domain names are also hyperlinks to the video website <https://sites.google.com/view/learning-to-simulate>.",
+      "caption_html": "Table 1: List of maximum number of particles N, sequence length K, and \nquantitative model accuracy (MSE) on the held-out test set. All domain names are also hyperlinks to the video website &lt;https://sites.google.com/view/learning-to-simulate&gt;.",
+      "src": "table-001-1d2f8e5e30cc.png"
+    },
+    {
+      "alt": "Figure 3: We can simulate many materials, from (a) Goop over (b) Water to (c) Sand, and (d) their interaction with rigid obstacles (WaterRamps). We can even train a single model on (e) multiple materials and their interaction (MultiMaterial). We applied pre-trained models on several out-of-distribution tasks, involving (f) high-res turbulence (trained on WaterRamps), (g) multi-material interactions with unseen objects (trained on MultiMaterial), and (h) generalizing on significantly larger domains (trained on WaterRamps). In the two bottom rows, we show a comparison of our model's prediction with the ground truth on the final frame for goop and sand, and on a representative mid-trajectory frame for water.",
+      "caption_html": "Figure 3: We can simulate many materials, from (a) Goop over (b) Water to (c) Sand, and (d) their interaction with rigid obstacles (WaterRamps). We can even train a single model on (e) multiple materials and their interaction (MultiMaterial). We applied pre-trained models on several out-of-distribution tasks, involving (f) high-res turbulence (trained on WaterRamps), (g) multi-material interactions with unseen objects (trained on MultiMaterial), and (h) generalizing on significantly larger domains (trained on WaterRamps). In the two bottom rows, we show a comparison of our model&#x27;s prediction with the ground truth on the final frame for goop and sand, and on a representative mid-trajectory frame for water.",
+      "src": "figure-003-693957c3ceb1.png"
+    },
+    {
+      "alt": "Figure 4: (left) Effect of different ablations (grey) against our model (red) on the one-step error (a,c,e,g,i) and the rollout error (b,d,f,h,j). Bars show the median seed performance averaged across the entire Goop test dataset. Error bars display lower and higher quartiles, and are shown for the default parameters. (right) Comparison of average performance of our GNS model to CConv. (k,l) Qualitative comparison between GNS (k) and CConv (l) in BoxBath after 50 rollout steps (video link). (m) Quantitative comparison of our GNS model (red) to the CConv model (grey) across the test set . For our model, we trained one or more seeds using the same set of hyper-parameters and show results for all seeds. For the CConv model we ran several variations including different radius sizes, noise levels, and number of unroll steps during training, and show the result for the best seed. Errors bars show the standard error of the mean across all of the trajectories in the test set (95% confidence level).",
+      "caption_html": "Figure 4: (left) Effect of different ablations (grey) against our model (red) on the one-step error (a,c,e,g,i) and the rollout error (b,d,f,h,j). Bars show the median seed performance averaged across the entire Goop test dataset. Error bars display lower and higher quartiles, and are shown for the default parameters. (right) Comparison of average performance of our GNS model to CConv. (k,l) Qualitative comparison between GNS (k) and CConv (l) in BoxBath after 50 rollout steps (video link). (m) Quantitative comparison of our GNS model (red) to the CConv model (grey) across the test set . For our model, we trained one or more seeds using the same set of hyper-parameters and show results for all seeds. For the CConv model we ran several variations including different radius sizes, noise levels, and number of unroll steps during training, and show the result for the best seed. Errors bars show the standard error of the mean across all of the trajectories in the test set (95% confidence level).",
+      "src": "figure-004-78f8b12fc535.png"
+    },
+    {
+      "alt": "Figure 5: Additional ablations (grey) on the Goop dataset compared to our default model (red). Error bars display lower and higher quartiles, and are shown for the default parameters. The same vertical limits from fig:main_ablations are reused for easier qualitative scale comparison.",
+      "caption_html": "Figure 5: Additional ablations (grey) on the Goop dataset compared to our default model (red). Error bars display lower and higher quartiles, and are shown for the default parameters. The same vertical limits from fig:main_ablations are reused for easier qualitative scale comparison.",
+      "src": "figure-005-36688eeb6997.png"
+    },
+    {
+      "alt": "Figure 6: Noise-related training variations (grey) on the Goop dataset compared to our default model (red). Error bars display lower and higher quartiles, and are shown for the default parameters. The same vertical limits from fig:main_ablations are reused for easier qualitative scale comparison.",
+      "caption_html": "Figure 6: Noise-related training variations (grey) on the Goop dataset compared to our default model (red). Error bars display lower and higher quartiles, and are shown for the default parameters. The same vertical limits from fig:main_ablations are reused for easier qualitative scale comparison.",
+      "src": "figure-006-41ce2f5f2a6b.png"
+    },
+    {
+      "alt": "Figure 7: Rollout error of one of our models as a function of time for water, sand and goop, using MSE, Optimal transport and MMD as metrics. Figures show curves for 3 trajectories in the evaluation datasets (colored curves). MSE tends to grow as function of time due to the chaotic character of the systems. Optimal transport and MMD, which are invariant to particle permutations, tend to decrease for Water and Sand towards the end of the rollout as they equilibrate towards a single consistent group of particles, due to the lower friction/viscosity. For Goop, which can remain in separate clusters in a chaotic manner, the Optimal Transport error can still be very high.",
+      "caption_html": "Figure 7: Rollout error of one of our models as a function of time for water, sand and goop, using MSE, Optimal transport and MMD as metrics. Figures show curves for 3 trajectories in the evaluation datasets (colored curves). MSE tends to grow as function of time due to the chaotic character of the systems. Optimal transport and MMD, which are invariant to particle permutations, tend to decrease for Water and Sand towards the end of the rollout as they equilibrate towards a single consistent group of particles, due to the lower friction/viscosity. For Goop, which can remain in separate clusters in a chaotic manner, the Optimal Transport error can still be very high.",
+      "src": "figure-007-a3722295ef5f.png"
+    },
+    {
+      "alt": "Figure 8: Effect of different ablations on Optimal Transport (top) and Maximum Mean Discrepancy (bottom) rollout errors. Bars show the median seed performance averaged across the entire test dataset. Error bars display lower and higher quartiles, and are shown for the default parameters.",
+      "caption_html": "Figure 8: Effect of different ablations on Optimal Transport (top) and Maximum Mean Discrepancy (bottom) rollout errors. Bars show the median seed performance averaged across the entire test dataset. Error bars display lower and higher quartiles, and are shown for the default parameters.",
+      "src": "figure-008-29314e097538.png"
+    },
+    {
+      "alt": "Figure 9: Rollout and one-step error as a function of the friction angle in the Continuous domain. Regions highlighted in red correspond to values of the friction angle not observed during training. Our results show that a model trained in the [0^∘, 30^∘] and [55^∘, 80^∘] ranges can produce good predictions across all friction angles (see also videos), with only marginally higher errors in the [30^∘, 55^∘] range that was not seen during training. Note that the dynamics at very low and very high friction angles are simply more complicated and harder to learn, hence the higher error.",
+      "caption_html": "Figure 9: Rollout and one-step error as a function of the friction angle in the Continuous domain. Regions highlighted in red correspond to values of the friction angle not observed during training. Our results show that a model trained in the [0^∘, 30^∘] and [55^∘, 80^∘] ranges can produce good predictions across all friction angles (see also videos), with only marginally higher errors in the [30^∘, 55^∘] range that was not seen during training. Note that the dynamics at very low and very high friction angles are simply more complicated and harder to learn, hence the higher error.",
+      "src": "figure-009-7ae51ddd1bb0.png"
     }
   ],
-  "table1": {
-    "title": "Table 1 Summary (Selected 3D Domains)",
-    "caption_html": "Maximum number of particles (<em>N</em>), sequence length (<em>K</em>), and MSE on the held-out test set:",
-    "rss_highlight_rows": [0, 1, 2],
-    "rows": [
-      { "domain": "Water-3D (SPH)", "N": "13k", "K": "800", "one_step": "8.66", "rollout": "10.1" },
-      { "domain": "Sand-3D", "N": "20k", "K": "350", "one_step": "1.42", "rollout": "0.554" },
-      { "domain": "Goop-3D", "N": "14k", "K": "300", "one_step": "1.32", "rollout": "0.618" },
-      { "domain": "Water-3D-S (SPH)", "N": "5.8k", "K": "800", "one_step": "9.66", "rollout": "9.52" },
-      { "domain": "BoxBath (PBD)", "N": "1k", "K": "150", "one_step": "54.5", "rollout": "4.2" },
-      { "domain": "Water", "N": "1.9k", "K": "1000", "one_step": "2.82", "rollout": "17.4", "divider": true },
-      { "domain": "Sand", "N": "2k", "K": "320", "one_step": "6.23", "rollout": "2.37" },
-      { "domain": "Goop", "N": "1.9k", "K": "400", "one_step": "2.91", "rollout": "1.89" },
-      { "domain": "MultiMaterial", "N": "2k", "K": "1000", "one_step": "1.81", "rollout": "16.9" },
-      { "domain": "FluidShake", "N": "1.3k", "K": "2000", "one_step": "2.1", "rollout": "20.1" },
-      { "domain": "WaterDrop", "N": "1k", "K": "1000", "one_step": "1.52", "rollout": "7.01" },
-      { "domain": "WaterDrop-XL", "N": "7.1k", "K": "1000", "one_step": "1.23", "rollout": "14.9" },
-      { "domain": "WaterRamps", "N": "2.3k", "K": "600", "one_step": "4.91", "rollout": "11.6" },
-      { "domain": "SandRamps", "N": "3.3k", "K": "400", "one_step": "2.77", "rollout": "2.07" },
-      { "domain": "RandomFloor", "N": "3.4k", "K": "600", "one_step": "2.77", "rollout": "6.72" },
-      { "domain": "Continuous", "N": "4.3k", "K": "400", "one_step": "2.06", "rollout": "1.06" }
-    ]
-  }
+  "guid": "arxiv-2002.09405v2",
+  "paper_date": "2020-09-14",
+  "paperreader_files": [
+    "audio.mp3",
+    "chapters.json",
+    "description.md",
+    "description.txt",
+    "figure-001-480dc0d38dd2.png",
+    "figure-002-1fd3058d3363.png",
+    "figure-003-693957c3ceb1.png",
+    "figure-004-78f8b12fc535.png",
+    "figure-005-36688eeb6997.png",
+    "figure-006-41ce2f5f2a6b.png",
+    "figure-007-a3722295ef5f.png",
+    "figure-008-29314e097538.png",
+    "figure-009-7ae51ddd1bb0.png",
+    "index.html",
+    "metadata.json",
+    "podcast-description.md",
+    "preview.html",
+    "table-001-1d2f8e5e30cc.png",
+    "visuals.json"
+  ],
+  "paperreader_identity": [
+    "2002.09405v2",
+    "2002.09405v2"
+  ],
+  "paperreader_source_hash": "026896c958030b25e6f6",
+  "pub_date": "Wed, 30 Dec 2026 12:00:00 GMT",
+  "title": "Learning to Simulate Complex Physics with Graph Networks"
 }

@@ -3,15 +3,139 @@
   "chapters": [
     {
       "startTime": 0,
-      "title": "Intro"
+      "title": "Paper information"
     },
     {
-      "startTime": 180,
-      "title": "Body"
+      "startTime": 12.25,
+      "title": "Opening"
     },
     {
-      "startTime": 900,
-      "title": "End"
+      "startTime": 47.85,
+      "title": "Abstract"
+    },
+    {
+      "startTime": 118.525,
+      "title": "Opening"
+    },
+    {
+      "startTime": 175.825,
+      "title": "Introduction"
+    },
+    {
+      "startTime": 307.625,
+      "title": "Related Work"
+    },
+    {
+      "startTime": 544.4,
+      "title": "General Learnable Simulation"
+    },
+    {
+      "startTime": 706.9,
+      "title": "Simulation as Message-Passing on a Graph"
+    },
+    {
+      "startTime": 991.2,
+      "title": "Experimental Methods"
+    },
+    {
+      "startTime": 1002.2,
+      "title": "Physical Domains"
+    },
+    {
+      "startTime": 1125.825,
+      "title": "GNS Implementation Details"
+    },
+    {
+      "startTime": 1482.5,
+      "title": "Training"
+    },
+    {
+      "startTime": 1702.975,
+      "title": "Evaluation"
+    },
+    {
+      "startTime": 1896.525,
+      "title": "Results"
+    },
+    {
+      "startTime": 1992.725,
+      "title": "Simulating Complex Materials"
+    },
+    {
+      "startTime": 2154.525,
+      "title": "Multiple Interacting Materials"
+    },
+    {
+      "startTime": 2285.75,
+      "title": "Generalization"
+    },
+    {
+      "startTime": 2435.325,
+      "title": "Key Architectural Choices"
+    },
+    {
+      "startTime": 2636.925,
+      "title": "Comparisons to Previous Models"
+    },
+    {
+      "startTime": 2808.875,
+      "title": "Conclusion"
+    },
+    {
+      "startTime": 2899.9,
+      "title": "Acknowledgements"
+    },
+    {
+      "startTime": 3635.5,
+      "title": "Appendix: Supplementary GNS Model Details"
+    },
+    {
+      "startTime": 3994.775,
+      "title": "Appendix: Physical Domains"
+    },
+    {
+      "startTime": 4204.475,
+      "title": "Appendix: Implementation Details"
+    },
+    {
+      "startTime": 4379.475,
+      "title": "Appendix: Training"
+    },
+    {
+      "startTime": 4725.325,
+      "title": "Appendix: Distributional Evaluation Metrics"
+    },
+    {
+      "startTime": 4804.05,
+      "title": "Appendix: Architectural Choices with Minor Impact on Performance"
+    },
+    {
+      "startTime": 4989.25,
+      "title": "Appendix: Noise-Related Training Parameters"
+    },
+    {
+      "startTime": 5260.75,
+      "title": "Appendix: Distributional Evaluation Metrics"
+    },
+    {
+      "startTime": 5317.3,
+      "title": "Appendix: Quantitative Results on all Datasets"
+    },
+    {
+      "startTime": 5552.1,
+      "title": "Appendix: Inference Times"
+    },
+    {
+      "startTime": 5968.4,
+      "title": "Appendix: Example Failure Cases"
+    },
+    {
+      "startTime": 6047.775,
+      "title": "Appendix: Continuous Convolution (CConv)"
+    },
+    {
+      "startTime": 6605.425,
+      "title": "Appendix: DPI"
     }
   ]
 }
