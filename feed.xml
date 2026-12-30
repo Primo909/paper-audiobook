@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:podcast="https://podcastindex.org/namespace/1.0"
+     xmlns:psc="http://podlove.org/simple-chapters">
+
+  <channel>
+    <title>Paper Audiobook</title>
+    <link>https://primo909.github.io/paper-audiobook/</link>
+    <description>
+      Scientific paper audiobooks on machine learning, physics simulation, and graph networks.
+    </description>
+    <language>en</language>
+    <itunes:author>Paper Audiobook</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+
+    <atom:link
+      href="https://primo909.github.io/paper-audiobook/feed.xml"
+      rel="self"
+      type="application/rss+xml"/>
+
+    <item>
+      <title>Learning to Simulate Complex Physics with Graph Networks (arXiv:2002.09405v2)</title>
+      <guid isPermaLink="false">arxiv-2002.09405v2</guid>
+      <pubDate>Wed, 30 Dec 2026 12:00:00 GMT</pubDate>
+      <link>https://primo909.github.io/paper-audiobook/</link>
+
+      <!-- Placeholder MP3 hosted on Archive.org -->
+      <enclosure
+        url="https://dn710802.ca.archive.org/0/items/memory_rm_librivox/memoryhowtouseit_01_atkinson.mp3"
+        length="12000000"
+        type="audio/mpeg"/>
+
+      <!-- Illustrative 20:00 duration for 15% / 75% timestamps -->
+      <itunes:duration>00:20:00</itunes:duration>
+
+      <!-- Podcasting 2.0 external chapters -->
+      <podcast:chapters
+        url="https://primo909.github.io/paper-audiobook/chapters.json"
+        type="application/json+chapters"/>
+
+      <!-- Podlove Simple Chapters (supported natively by AntennaPod) -->
+      <psc:chapters version="1.2">
+        <psc:chapter start="00:00:00.000" title="Intro (0%–15%)" />
+        <psc:chapter start="00:03:00.000" title="Body (15%–75%)" />
+        <psc:chapter start="00:15:00.000" title="End (75%–100%)" />
+      </psc:chapters>
+
+      <description><![CDATA[
+        <p><strong>Authors:</strong> Alvaro Sanchez-Gonzalez, Jonathan Godwin, Tobias Pfaff, Rex Ying, Jure Leskovec, Peter W. Battaglia</p>
+        <p><strong>Source:</strong> <a href="https://arxiv.org/html/2002.09405v2">arXiv:2002.09405v2 (HTML)</a> | <a href="https://arxiv.org/abs/2002.09405v2">Abstract</a></p>
+
+        <h3>Summary</h3>
+        <p>
+          Introduces Graph Network-based Simulators (GNS), a general framework for learning complex physical simulations
+          (fluids, rigid solids, deformable materials) by representing particles as nodes in a graph and computing
+          dynamics via learned message-passing.
+        </p>
+
+        <h3>Chapters (0% / 15% / 75%)</h3>
+        <ul>
+          <li><strong>00:00 (0%):</strong> Intro — motivation, particle-based simulation, and GNS overview</li>
+          <li><strong>03:00 (15%):</strong> Body — Encoder-Processor-Decoder architecture, experiments, and ablations</li>
+          <li><strong>15:00 (75%):</strong> End — generalization, limitations, and conclusions</li>
+        </ul>
+
+        <h3>Figures</h3>
+        <p><img src="https://arxiv.org/html/2002.09405v2/extracted/x1.png" alt="Figure 1: GNS Overview" style="max-width:100%;" /></p>
+        <p><em>Figure 1:</em> Overview of the Graph Network-based Simulator (GNS) framework.</p>
+
+        <p><a href="https://primo909.github.io/paper-audiobook/">View full figures, tables, and interactive chapter player</a></p>
+      ]]></description>
+    </item>
+  </channel>
+</rss>

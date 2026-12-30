@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Paper Audiobook — arXiv:2002.09405v2</title>
+  <style>
+    body {
+      font-family: system-ui, -apple-system, sans-serif;
+      line-height: 1.6;
+      max-width: 860px;
+      margin: 2rem auto;
+      padding: 0 1rem;
+      color: #1f2937;
+      background: #f9fafb;
+    }
+    header, section {
+      background: #ffffff;
+      border: 1px solid #e5e7eb;
+      border-radius: 10px;
+      padding: 1.5rem;
+      margin-bottom: 1.5rem;
+    }
+    h1 { margin-top: 0; font-size: 1.6rem; }
+    .meta { color: #4b5563; font-size: 0.95rem; margin-bottom: 1rem; }
+    .btn {
+      display: inline-block;
+      background: #2563eb;
+      color: #fff;
+      text-decoration: none;
+      padding: 0.5rem 1rem;
+      border-radius: 6px;
+      font-weight: 500;
+      margin-right: 0.5rem;
+    }
+    .btn-outline {
+      background: transparent;
+      color: #2563eb;
+      border: 1px solid #2563eb;
+    }
+    audio { width: 100%; margin: 1rem 0 0.5rem; }
+    .chapters button {
+      margin-right: 0.5rem;
+      margin-top: 0.5rem;
+      padding: 0.4rem 0.8rem;
+      border: 1px solid #d1d5db;
+      border-radius: 6px;
+      background: #f3f4f6;
+      cursor: pointer;
+    }
+    .chapters button:hover { background: #e5e7eb; }
+    figure {
+      margin: 1.25rem 0;
+      padding: 1rem;
+      border: 1px solid #e5e7eb;
+      border-radius: 8px;
+      background: #fafafa;
+      text-align: center;
+    }
+    figure img { max-width: 100%; height: auto; border-radius: 4px; }
+    figcaption { margin-top: 0.5rem; font-size: 0.9rem; color: #4b5563; text-align: left; }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 1rem 0;
+      font-size: 0.92rem;
+    }
+    th, td {
+      border: 1px solid #d1d5db;
+      padding: 0.55rem 0.75rem;
+      text-align: left;
+    }
+    th { background: #f3f4f6; }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Learning to Simulate Complex Physics with Graph Networks</h1>
+    <p class="meta">
+      Alvaro Sanchez-Gonzalez, Jonathan Godwin, Tobias Pfaff, Rex Ying, Jure Leskovec, Peter W. Battaglia &middot;
+      <a href="https://arxiv.org/html/2002.09405v2">arXiv:2002.09405v2 (HTML)</a>
+    </p>
+    <a class="btn" href="feed.xml">RSS Feed (feed.xml)</a>
+    <a class="btn btn-outline" href="antennapod-subscribe://primo909.github.io/paper-audiobook/feed.xml">Subscribe in AntennaPod</a>
+  </header>
+
+  <section>
+    <h2>Episode Audio &amp; Chapters</h2>
+    <p class="meta">Placeholder MP3 served from Archive.org. Chapter buttons jump dynamically by percentage of the track.</p>
+    <audio id="player" controls preload="metadata">
+      <source src="https://dn710802.ca.archive.org/0/items/memory_rm_librivox/memoryhowtouseit_01_atkinson.mp3" type="audio/mpeg" />
+      Your browser does not support the audio element.
+    </audio>
+    <div class="chapters">
+      <button type="button" onclick="jumpToPct(0)">Intro (0%–15%)</button>
+      <button type="button" onclick="jumpToPct(0.15)">Body (15%–75%)</button>
+      <button type="button" onclick="jumpToPct(0.75)">End (75%–100%)</button>
+    </div>
+  </section>
+
+  <section>
+    <h2>Abstract</h2>
+    <p>
+      This paper introduces <strong>Graph Network-based Simulators (GNS)</strong>, a general framework for
+      learning to simulate complex physical systems using particle-based representations and graph networks.
+      The model uses an Encoder-Processor-Decoder architecture that computes particle interactions via learned
+      message-passing steps and generalizes across materials, resolutions, and longer rollouts.
+    </p>
+  </section>
+
+  <section>
+    <h2>Figures</h2>
+    <p class="meta">Update the <code>src</code> attributes below if you download the exact PNG/SVG files into your repo or use the exact extracted URLs from arXiv HTML.</p>
+
+    <figure>
+      <img src="https://arxiv.org/html/2002.09405v2/extracted/x1.png" alt="Figure 1 placeholder" />
+      <figcaption><strong>Figure 1:</strong> Overview of the Graph Network-based Simulator (GNS) rollout across physical domains (fluids, sand, goop, and rigid interactions).</figcaption>
+    </figure>
+
+    <figure>
+      <img src="https://arxiv.org/html/2002.09405v2/extracted/x2.png" alt="Figure 2 placeholder" />
+      <figcaption><strong>Figure 2:</strong> Encoder-Processor-Decoder architecture using graph construction and <em>M</em> message-passing steps.</figcaption>
+    </figure>
+  </section>
+
+  <section>
+    <h2>Tables</h2>
+
+    <h3>Table 1: GNS Architecture &amp; Training Summary</h3>
+    <table>
+      <thead>
+        <tr>
+          <th>Component</th>
+          <th>Description</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Encoder</td>
+          <td>Maps particle states (positions, velocities, material types) to latent node/edge embeddings</td>
+        </tr>
+        <tr>
+          <td>Processor</td>
+          <td><em>M</em> sequential Graph Network message-passing blocks with residual connections</td>
+        </tr>
+        <tr>
+          <td>Decoder</td>
+          <td>Predicts particle accelerations integrated via semi-implicit Euler update</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h3>Table 2: Episode Chapters</h3>
+    <table>
+      <thead>
+        <tr>
+          <th>Chapter</th>
+          <th>Range</th>
+          <th>Timestamp (for 20:00 track)</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Intro</td>
+          <td>0% – 15%</td>
+          <td>00:00</td>
+        </tr>
+        <tr>
+          <td>Body</td>
+          <td>15% – 75%</td>
+          <td>03:00</td>
+        </tr>
+        <tr>
+          <td>End</td>
+          <td>75% – 100%</td>
+          <td>15:00</td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <script>
+    const player = document.getElementById('player');
+    function jumpToPct(pct) {
+      if (player.duration && !isNaN(player.duration)) {
+        player.currentTime = player.duration * pct;
+        player.play();
+      } else {
+        // Fallback to illustrative 20:00 duration if metadata hasn't loaded yet
+        player.currentTime = 1200 * pct;
+        player.play();
+      }
+    }
+  </script>
+</body>
+</html>
